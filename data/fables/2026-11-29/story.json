@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-29",
+  "theme": "hardship",
+  "theme_label": "고난과 역경",
+  "quote": {
+    "id": "camus-invincible-summer",
+    "author": {
+      "en": "Albert Camus",
+      "ko": "알베르 카뮈",
+      "zh-cn": "阿尔贝·加缪",
+      "fr": "Albert Camus"
+    },
+    "text": {
+      "en": "In the midst of winter, I found there was, within me, an invincible summer.",
+      "ko": "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다.",
+      "zh-cn": "在隆冬，我终于知道，我身上有一个不可战胜的夏天。",
+      "fr": "Au milieu de l'hiver, j'ai découvert en moi un invincible été."
+    }
+  },
+  "title": {
+    "en": "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다.",
+    "ko": "겨울 한가운데서, 나는 내…"
+  },
+  "caption": {
+    "en": "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다.\n\n#fable #quotes #quoteoftheday #wisdom #motivation",
+    "ko": "겨울 한가운데서, 나는 내…\n\n#명언 #오늘의명언 #우화 #위로 #동기부여"
+  },
+  "hook": {
+    "lines": {
+      "en": [
+        "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다.",
+        "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다."
+      ],
+      "ko": [
+        "겨울 한가운데서, 나는 내…",
+        "겨울 한가운데서, 나는 내…"
+      ]
+    },
+    "highlight": {
+      "en": "",
+      "ko": ""
+    }
+  },
+  "moral": {
+    "en": "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다.",
+    "ko": "겨울 한가운데서, 나는 내…"
+  },
+  "characters": "a man in his 30s, short black hair, tired eyes, plain grey shirt",
+  "cta": {
+    "en": "Follow @shinsegi.en — a new story every day",
+    "ko": "매일 새로운 이야기 @shinsegi.kr"
+  },
+  "scenes": [
+    {
+      "act": "quote",
+      "image_prompt": "empty winter courtyard, bare stone bench, early morning, no people, long shot",
+      "narration": {
+        "en": "In the midst of winter, I found there was, within me, an invincible summer. — Albert Camus.",
+        "ko": "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다. — 알베르 카뮈."
+      },
+      "subtitle": {
+        "en": "In the midst of winter, I found there was, within me, an invincible summer.",
+        "ko": "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다."
+      }
+    },
+    {
+      "act": "hook",
+      "image_prompt": "frosted apartment window, dim dawn, a man looking outside, seen from behind, long shot",
+      "narration": {
+        "en": "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다. 겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다",
+        "ko": "겨울 한가운데서, 나는 내. 겨울 한가운데서, 나는 내"
+      },
+      "subtitle": {
+        "en": "Winter did not leave. I stopped waiting for it to.",
+        "ko": "겨울은 떠나지 않았다. 나는 그걸 기다리지 않게 됐다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "small apartment kitchen, kettle on stove, morning, a man filling a cup, distant small figure, wide shot",
+      "narration": {
+        "en": "At dawn, I boiled water for tea.",
+        "ko": "새벽에 차를 마시려고 물을 끓였다."
+      },
+      "subtitle": {
+        "en": "At dawn, I boiled water for tea.",
+        "ko": "새벽에 차를 마시려고 물을 끓였다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "snow-covered bus stop, stalled bus in distance, morning, a man waiting, seen from behind, long shot",
+      "narration": {
+        "en": "The bus never came. My plans slipped.",
+        "ko": "버스는 오지 않았다. 계획도 밀려났다."
+      },
+      "subtitle": {
+        "en": "The bus never came. My plans slipped.",
+        "ko": "버스는 오지 않았다. 계획도 밀려났다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "quiet public library desk, scattered papers, noon, a man sorting pages, distant small figure, wide shot",
+      "narration": {
+        "en": "At noon, I tried to work again.",
+        "ko": "점심 무렵, 다시 일을 붙잡았다."
+      },
+      "subtitle": {
+        "en": "At noon, I tried to work again.",
+        "ko": "점심 무렵, 다시 일을 붙잡았다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "closed neighborhood repair shop, fallen signboard, afternoon, a man lifting it, seen from behind, long shot",
+      "narration": {
+        "en": "The shop was closed. I raised its sign.",
+        "ko": "가게는 닫혀 있었다. 간판을 다시 세웠다."
+      },
+      "subtitle": {
+        "en": "The shop was closed. I raised its sign.",
+        "ko": "가게는 닫혀 있었다. 간판을 다시 세웠다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "empty rooftop terrace, snow thinning beside a drain, night, a man clearing leaves, distant small figure, wide shot",
+      "narration": {
+        "en": "At night, I cleared the blocked drain.",
+        "ko": "밤이 되자 막힌 배수구를 치웠다."
+      },
+      "subtitle": {
+        "en": "At night, I cleared the blocked drain.",
+        "ko": "밤이 되자 막힌 배수구를 치웠다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "late-night home office, laptop with blank document, desk lamp, a man typing, seen from behind, long shot",
+      "narration": {
+        "en": "My inbox stayed full. I sent one reply.",
+        "ko": "메일함은 여전히 가득했다. 답장 하나를 보냈다."
+      },
+      "subtitle": {
+        "en": "My inbox stayed full. I sent one reply.",
+        "ko": "메일함은 여전히 가득했다. 답장 하나를 보냈다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "quiet laundromat, washing machines turning, late evening, a man folding a shirt, distant small figure, wide shot",
+      "narration": {
+        "en": "The bills remained. I folded clean clothes.",
+        "ko": "고지서는 그대로였다. 마른 옷을 개었다."
+      },
+      "subtitle": {
+        "en": "The bills remained. I folded clean clothes.",
+        "ko": "고지서는 그대로였다. 마른 옷을 개었다."
+      }
+    },
+    {
+      "act": "outro",
+      "image_prompt": "empty road to the horizon, one small distant figure",
+      "narration": {
+        "ko": "겨울 한가운데서, 나는 내…",
+        "en": "겨울 한가운데서, 나는 내 안에 이길 수 없는 여름이 있다는 걸 알았다."
+      },
+      "subtitle": {
+        "en": "그 자리도 결국 익숙함이 된다.",
+        "ko": "그 자리도 결국 익숙함이…"
+      }
+    }
+  ],
+  "naturalness_issues": []
+}
