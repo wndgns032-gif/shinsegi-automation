@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-30",
+  "theme": "growth",
+  "theme_label": "배움과 성장",
+  "quote": {
+    "id": "confucius-know",
+    "author": {
+      "en": "Confucius",
+      "ko": "공자",
+      "zh-cn": "孔子",
+      "fr": "Confucius"
+    },
+    "text": {
+      "en": "To know what you know and to know what you do not know — that is knowledge.",
+      "ko": "아는 것을 안다 하고, 모르는 것을 모른다 하는 것, 그것이 아는 것이다.",
+      "zh-cn": "知之为知之，不知为不知，是知也。",
+      "fr": "Savoir que l'on sait ce que l'on sait, et que l'on ignore ce que l'on ignore : voilà la vraie connaissance."
+    }
+  },
+  "title": {
+    "en": "The Shape of Knowing",
+    "ko": "안다는 것의 모양"
+  },
+  "caption": {
+    "en": "A quiet note on learning, mistakes, and the limits of certainty.\n\n#fable #quotes #quoteoftheday #wisdom #motivation",
+    "ko": "배움과 실수, 확신의 경계에 관한 기록.\n\n#명언 #오늘의명언 #우화 #위로 #동기부여"
+  },
+  "hook": {
+    "lines": {
+      "en": [
+        "I mistook a familiar answer for knowledge.",
+        "The test began when I stopped pretending."
+      ],
+      "ko": [
+        "익숙한 답을 안다고 여겼다.",
+        "모르는 척을 멈추자 시험이 시작됐다."
+      ]
+    },
+    "highlight": {
+      "en": "stopped pretending",
+      "ko": "모르는 척을 멈추자"
+    }
+  },
+  "moral": {
+    "en": "Knowing includes knowing where knowledge ends.",
+    "ko": "앎에는 모르는 곳을 아는 일도 들어 있다."
+  },
+  "characters": "a man in his 30s, short black hair, tired eyes, plain grey shirt",
+  "cta": {
+    "en": "Follow @shinsegi.en — a new story every day",
+    "ko": "매일 새로운 이야기 @shinsegi.kr"
+  },
+  "scenes": [
+    {
+      "act": "quote",
+      "image_prompt": "quiet library reading table at dawn, open book and empty chair, long shot",
+      "narration": {
+        "ko": "아는 것을 안다 하고, 모르는 것을 모른다 하는 것, 그것이 아는 것이다. — 공자.",
+        "en": "To know what you know and to know what you do not know — that is knowledge. — Confucius."
+      },
+      "subtitle": {
+        "en": "오늘의 문장 하나.",
+        "ko": "오늘의 문장 하나."
+      }
+    },
+    {
+      "act": "hook",
+      "image_prompt": "small apartment kitchen in early morning, a man rereading a marked page, seen from behind",
+      "narration": {
+        "ko": "익숙한 답을 안다고 여겼다. 모르는 척을 멈추자 시험이 시작됐다",
+        "en": "I mistook a familiar answer for knowledge. The test began when I stopped pretending"
+      },
+      "subtitle": {
+        "en": "생각은 매일 같은 자리를 찾는다.",
+        "ko": "생각은 매일 같은 자리를…"
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "university lecture hall in the morning, a man copying notes at the back, distant small figure",
+      "narration": {
+        "en": "That morning, I copied every formula.",
+        "ko": "그날 아침, 나는 공식을 베껴 적었다."
+      },
+      "subtitle": {
+        "en": "That morning, I copied every formula.",
+        "ko": "그날 아침, 나는 공식을 베껴 적었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "campus corridor under a wall clock, a man checking his notes while walking, wide shot",
+      "narration": {
+        "en": "I thought the page meant I understood.",
+        "ko": "페이지를 채우면 이해한 줄 알았다."
+      },
+      "subtitle": {
+        "en": "I thought the page meant I understood.",
+        "ko": "페이지를 채우면 이해한 줄 알았다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "quiet seminar room at noon, a man facing an unanswered question on a board, long shot",
+      "narration": {
+        "en": "At noon, one question broke that certainty.",
+        "ko": "정오의 질문 하나가 확신을 깨뜨렸다."
+      },
+      "subtitle": {
+        "en": "At noon, one question broke that certainty.",
+        "ko": "정오의 질문 하나가 확신을 깨뜨렸다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "campus courtyard in late afternoon, a man writing unknown terms in a notebook, distant small figure",
+      "narration": {
+        "en": "I wrote down what I could not explain.",
+        "ko": "설명 못 한 것들을 노트에 적었다."
+      },
+      "subtitle": {
+        "en": "I wrote down what I could not explain.",
+        "ko": "설명 못 한 것들을 노트에 적었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "late-night study room, a man reopening the textbook beside a desk lamp, seen from behind",
+      "narration": {
+        "en": "At night, I returned to the first page.",
+        "ko": "밤이 되자 첫 페이지로 돌아갔다."
+      },
+      "subtitle": {
+        "en": "At night, I returned to the first page.",
+        "ko": "밤이 되자 첫 페이지로 돌아갔다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "modern office meeting room after work, a man reviewing a spreadsheet at a laptop, wide shot",
+      "narration": {
+        "en": "In meetings, I used to guess through unclear data.",
+        "ko": "회의에서 나는 불분명한 수치를 짐작으로 넘겼다."
+      },
+      "subtitle": {
+        "en": "In meetings, I used to guess through unclear data.",
+        "ko": "회의에서 나는 불분명한 수치를 짐작으로 넘겼다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "quiet office stairwell at night, a man checking a report on his phone, distant small figure",
+      "narration": {
+        "en": "Now I mark what needs checking before I speak.",
+        "ko": "이제 말하기 전, 확인할 부분을 표시한다."
+      },
+      "subtitle": {
+        "en": "Now I mark what needs checking before I speak.",
+        "ko": "이제 말하기 전, 확인할 부분을 표시한다."
+      }
+    },
+    {
+      "act": "outro",
+      "image_prompt": "empty classroom at night, erased board and closed notebook, long shot",
+      "narration": {
+        "ko": "앎에는 모르는 곳을 아는 일도 들어 있다.",
+        "en": "Knowing includes knowing where knowledge ends."
+      },
+      "subtitle": {
+        "en": "그 자리도 결국 익숙함이 된다.",
+        "ko": "그 자리도 결국 익숙함이…"
+      }
+    }
+  ],
+  "naturalness_issues": []
+}
