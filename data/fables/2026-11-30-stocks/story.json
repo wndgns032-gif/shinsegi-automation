@@ -1,0 +1,195 @@
+{
+ "title": {
+  "en": "The Chip Behind the Cloud",
+  "ko": "클라우드 뒤의 칩"
+ },
+ "caption": {
+  "en": "Broadcom reached the $1.49 trillion scale by selling the hidden infrastructure behind data centers: custom chips and software that businesses keep depending on.",
+  "ko": "브로드컴은 데이터센터의 맞춤 반도체와 인프라 소프트웨어를 팔며 몸집을 키웠다. 눈에 잘 띄지 않는 기반이 오래 쓰이는 구조였다."
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "At $1.49 trillion,",
+    "Broadcom sells what stays hidden."
+   ],
+   "ko": [
+    "시총 1.49조 달러.",
+    "브로드컴은 보이지 않는 걸 판다."
+   ]
+  },
+  "highlight": {
+   "en": "what stays hidden",
+   "ko": "보이지 않는 걸"
+  }
+ },
+ "moral": {
+  "en": "The quietest layer can hold the whole system.",
+  "ko": "가장 조용한 기반이 전체를 받치기도 한다."
+ },
+ "cta": {
+  "en": "More company stories, observed from a distance.",
+  "ko": "멀리서 관찰한 기업 이야기."
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "The unseen layer",
+    "ko": "보이지 않는 기반"
+   },
+   "narration": {
+    "en": "At $1.49 trillion, Broadcom sells what stays hidden.",
+    "ko": "시총 1.49조 달러. 브로드컴은 보이지 않는 걸 판다."
+   },
+   "image_hint": {
+    "en": "vast data center corridor at night, no person, long rows of server racks"
+   },
+   "image_prompt": "vast data center corridor at night, no person, long rows of server racks"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "A crowded market",
+    "ko": "붐비는 시장"
+   },
+   "narration": {
+    "en": "Every server needs a way to talk.",
+    "ko": "서버마다 서로 통할 길이 필요했다."
+   },
+   "image_hint": {
+    "en": "electronics trade show floor, one distant visitor walking between booths, seen from behind, long shot"
+   },
+   "image_prompt": "electronics trade show floor, one distant visitor walking between booths, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "The custom route",
+    "ko": "맞춤형 경로"
+   },
+   "narration": {
+    "en": "Broadcom built chips around each customer's design.",
+    "ko": "브로드컴은 고객 설계에 맞춰 칩을 만들었다."
+   },
+   "image_hint": {
+    "en": "semiconductor fabrication cleanroom, one distant engineer inspecting equipment, seen from behind, long shot"
+   },
+   "image_prompt": "semiconductor fabrication cleanroom, one distant engineer inspecting equipment, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "A network takes shape",
+    "ko": "네트워크가 놓이다"
+   },
+   "narration": {
+    "en": "Switches moved data across the room.",
+    "ko": "스위치가 데이터의 길을 잇고 있었다."
+   },
+   "image_hint": {
+    "en": "data center loading bay, one technician guiding a rack into place, seen from behind, long shot"
+   },
+   "image_prompt": "data center loading bay, one technician guiding a rack into place, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Software joins in",
+    "ko": "소프트웨어의 합류"
+   },
+   "narration": {
+    "en": "Then software entered the same system.",
+    "ko": "이후 소프트웨어도 같은 구조에 들어왔다."
+   },
+   "image_hint": {
+    "en": "corporate server room in an older office tower, one distant worker checking a cabinet, seen from behind, long shot"
+   },
+   "image_prompt": "corporate server room in an older office tower, one distant worker checking a cabinet, seen from behind, long shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "More than a component",
+    "ko": "부품 그 이상"
+   },
+   "narration": {
+    "en": "The sale reached beyond a single chip.",
+    "ko": "판매는 칩 하나에서 끝나지 않았다."
+   },
+   "image_hint": {
+    "en": "network operations floor, one distant operator crossing between equipment rows, seen from behind, long shot"
+   },
+   "image_prompt": "network operations floor, one distant operator crossing between equipment rows, seen from behind, long shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "Built into routine",
+    "ko": "일상에 박히다"
+   },
+   "narration": {
+    "en": "Its tools settled into daily operations.",
+    "ko": "그 도구들은 일상의 운영에 자리 잡았다."
+   },
+   "image_hint": {
+    "en": "university computing center at dusk, one staff member walking past server cabinets, seen from behind, long shot"
+   },
+   "image_prompt": "university computing center at dusk, one staff member walking past server cabinets, seen from behind, long shot"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "Right now",
+    "ko": "바로 지금"
+   },
+   "narration": {
+    "en": "A cloud request travels through hidden hardware.",
+    "ko": "지금도 클라우드 요청은 숨은 장비를 지난다."
+   },
+   "image_hint": {
+    "en": "city data center entrance at dawn, one worker unlocking the service door, seen from behind, long shot"
+   },
+   "image_prompt": "city data center entrance at dawn, one worker unlocking the service door, seen from behind, long shot"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "One quiet shift",
+    "ko": "조용한 교대"
+   },
+   "narration": {
+    "en": "One technician checks a blinking rack.",
+    "ko": "한 기술자가 깜박이는 장비를 살핀다."
+   },
+   "image_hint": {
+    "en": "suburban network exchange at night, one distant technician walking beside a rack, seen from behind, long shot"
+   },
+   "image_prompt": "suburban network exchange at night, one distant technician walking beside a rack, seen from behind, long shot"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "The quiet foundation",
+    "ko": "조용한 기반"
+   },
+   "narration": {
+    "en": "The quietest layer can hold the whole system.",
+    "ko": "가장 조용한 기반이 전체를 받치기도 한다."
+   },
+   "image_hint": {
+    "en": "undersea cable landing station at sunset, one distant engineer looking across the equipment hall, seen from behind, long shot"
+   },
+   "image_prompt": "undersea cable landing station at sunset, one distant engineer looking across the equipment hall, seen from behind, long shot"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-11-30-stocks",
+ "theme": "stocks",
+ "symbol": "AVGO",
+ "quote": {
+  "text": "Broadcom Inc.",
+  "author": "NASDAQ AVGO"
+ }
+}
