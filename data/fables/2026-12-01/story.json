@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-01",
+  "theme": "courage",
+  "theme_label": "도전과 용기",
+  "quote": {
+    "id": "goethe-boldness",
+    "author": {
+      "en": "Johann Wolfgang von Goethe",
+      "ko": "괴테",
+      "zh-cn": "歌德",
+      "fr": "Goethe"
+    },
+    "text": {
+      "en": "Whatever you can do, or dream you can, begin it. Boldness has genius, power and magic in it.",
+      "ko": "할 수 있겠다 싶거나 꿈꿀 수 있는 일이라면, 시작하세요. 대담함에는 천재성과 힘과 마법이 들어 있다.",
+      "zh-cn": "只要你能想到、能梦到的事，就去做吧。大胆之中自有天赋、力量与魔力。",
+      "fr": "Tout ce que tu peux faire ou rêver de faire, commence-le. L'audace contient du génie, de la force et de la magie."
+    }
+  },
+  "title": {
+    "en": "The First Mark",
+    "ko": "첫 번째 표시"
+  },
+  "caption": {
+    "en": "A beginning is rarely neat.\n\n#fable #quotes #quoteoftheday #wisdom #motivation",
+    "ko": "시작은 대개 말끔하지 않다.\n\n#명언 #오늘의명언 #우화 #위로 #동기부여"
+  },
+  "hook": {
+    "lines": {
+      "en": [
+        "The first attempt looked embarrassingly small.",
+        "That was still where the work began."
+      ],
+      "ko": [
+        "첫 시도는 민망할 만큼 초라했다.",
+        "그래도 일이 시작된 곳은 거기였다."
+      ]
+    },
+    "highlight": {
+      "en": "where the work began",
+      "ko": "일이 시작된 곳"
+    }
+  },
+  "moral": {
+    "en": "Courage is the mark left by beginning.",
+    "ko": "용기는 시작하며 남긴 표시다."
+  },
+  "characters": "a man in his 30s, short black hair, tired eyes, plain grey shirt",
+  "cta": {
+    "en": "Follow @shinsegi.en — a new story every day",
+    "ko": "매일 새로운 이야기 @shinsegi.kr"
+  },
+  "scenes": [
+    {
+      "act": "quote",
+      "image_prompt": "quiet lakeside pier at dawn, untouched notebook on a wooden bench, long shot",
+      "narration": {
+        "en": "Whatever you can do, or dream you can, begin it. Boldness has genius, power and magic in it. — Johann Wolfgang von Goethe.",
+        "ko": "할 수 있겠다 싶거나 꿈꿀 수 있는 일이라면, 시작하세요. 대담함에는 천재성과 힘과 마법이 들어 있다. — 괴테."
+      },
+      "subtitle": {
+        "en": "Whatever you can do, or dream you can, begin it.",
+        "ko": "할 수 있겠다 싶거나 꿈꿀 수 있는 일이라면, 시작하세요."
+      }
+    },
+    {
+      "act": "hook",
+      "image_prompt": "apartment desk at early morning, a man opening a blank notebook, seen from behind",
+      "narration": {
+        "en": "The first attempt looked embarrassingly small. That was still where the work began",
+        "ko": "첫 시도는 민망할 만큼 초라했다. 그래도 일이 시작된 곳은 거기였다"
+      },
+      "subtitle": {
+        "en": "The first attempt looked embarrassingly small. That was still where the work began.",
+        "ko": "첫 시도는 민망할 만큼 초라했다. 그래도 일이 시작된 곳은 거기였다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "shared workshop at sunrise, a man measuring a rough wooden plank, distant small figure",
+      "narration": {
+        "en": "At dawn, I began building a shelf.",
+        "ko": "새벽에 나는 선반을 만들기 시작했다."
+      },
+      "subtitle": {
+        "en": "At dawn, I began building a shelf.",
+        "ko": "새벽에 나는 선반을 만들기 시작했다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "hardware store aisle in the morning, a man comparing crooked boards, long shot",
+      "narration": {
+        "en": "The boards I bought were warped.",
+        "ko": "사 온 판자들은 모두 휘어 있었다."
+      },
+      "subtitle": {
+        "en": "The boards I bought were warped.",
+        "ko": "사 온 판자들은 모두 휘어 있었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "apartment stairwell by a narrow window, a man carrying a bent board, seen from behind",
+      "narration": {
+        "en": "On the stairs, one slipped from my hands.",
+        "ko": "계단에서 판자 하나가 손에서 미끄러졌다."
+      },
+      "subtitle": {
+        "en": "On the stairs, one slipped from my hands.",
+        "ko": "계단에서 판자 하나가 손에서 미끄러졌다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "rooftop landing under afternoon clouds, a man studying a hand-drawn sketch, distant small figure",
+      "narration": {
+        "en": "By afternoon, my measurements no longer matched.",
+        "ko": "오후가 되자 치수가 맞지 않았다."
+      },
+      "subtitle": {
+        "en": "By afternoon, my measurements no longer matched.",
+        "ko": "오후가 되자 치수가 맞지 않았다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "basement workbench at night, a man sanding a short uneven plank, long shot",
+      "narration": {
+        "en": "At night, I marked the wood and tried again.",
+        "ko": "밤이 되자 판자에 표시하고 다시 손댔다."
+      },
+      "subtitle": {
+        "en": "At night, I marked the wood and tried again.",
+        "ko": "밤이 되자 판자에 표시하고 다시 손댔다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "office meeting room in the morning, a man preparing a laptop before a presentation, seen from behind",
+      "narration": {
+        "en": "At work, my first draft often misses the brief.",
+        "ko": "일터에서도 첫 초안은 종종 요구와 빗나간다."
+      },
+      "subtitle": {
+        "en": "At work, my first draft often misses the brief.",
+        "ko": "일터에서도 첫 초안은 종종 요구와 빗나간다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "late-night kitchen table, a man revising a document beside a cooling mug, long shot",
+      "narration": {
+        "en": "The useful part starts when I reopen the file.",
+        "ko": "쓸모 있는 순간은 파일을 다시 열 때 온다."
+      },
+      "subtitle": {
+        "en": "The useful part starts when I reopen the file.",
+        "ko": "쓸모 있는 순간은 파일을 다시 열 때 온다."
+      }
+    },
+    {
+      "act": "outro",
+      "image_prompt": "quiet riverside path at dusk, a man walking away with a folded sketch, distant small figure",
+      "narration": {
+        "en": "Courage is the mark left by beginning.",
+        "ko": "용기는 시작하며 남긴 표시다."
+      },
+      "subtitle": {
+        "en": "Courage is the mark left by beginning.",
+        "ko": "용기는 시작하며 남긴 표시다."
+      }
+    }
+  ],
+  "naturalness_issues": []
+}
