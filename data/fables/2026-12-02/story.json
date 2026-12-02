@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-02",
+  "theme": "hardship",
+  "theme_label": "고난과 역경",
+  "quote": {
+    "id": "nietzsche-stronger",
+    "author": {
+      "en": "Friedrich Nietzsche",
+      "ko": "프리드리히 니체",
+      "zh-cn": "尼采",
+      "fr": "Friedrich Nietzsche"
+    },
+    "text": {
+      "en": "What does not kill me makes me stronger.",
+      "ko": "나를 죽이지 못하는 것은 나를 더 강하게 만든다.",
+      "zh-cn": "凡杀不死我的，必使我更强大。",
+      "fr": "Ce qui ne me tue pas me rend plus fort."
+    }
+  },
+  "title": {
+    "en": "나를 죽이지 못하는 것은 나를 더 강하게 만든다. — 프리드리히 니체",
+    "ko": "나를 죽이지 못하는 것은…"
+  },
+  "caption": {
+    "en": "나를 죽이지 못하는 것은 나를 더 강하게 만든다. — 프리드리히 니체\n\n#fable #quotes #quoteoftheday #wisdom #motivation",
+    "ko": "나를 죽이지 못하는 것은…\n\n#명언 #오늘의명언 #우화 #위로 #동기부여"
+  },
+  "hook": {
+    "lines": {
+      "en": [
+        "나를 죽이지 못하는 것은 나를 더 강하게 만든다. — 프리드리히 니체",
+        "나를 죽이지 못하는 것은 나를 더 강하게 만든다. — 프리드리히 니체"
+      ],
+      "ko": [
+        "나를 죽이지 못하는 것은…",
+        "나를 죽이지 못하는 것은…"
+      ]
+    },
+    "highlight": {
+      "en": "",
+      "ko": ""
+    }
+  },
+  "moral": {
+    "en": "나를 죽이지 못하는 것은 나를 더 강하게 만든다. — 프리드리히 니체",
+    "ko": "나를 죽이지 못하는 것은…"
+  },
+  "characters": "a man in his 30s, short black hair, tired eyes, plain grey shirt",
+  "cta": {
+    "en": "Follow @shinsegi.en — a new story every day",
+    "ko": "매일 새로운 이야기 @shinsegi.kr"
+  },
+  "scenes": [
+    {
+      "act": "quote",
+      "image_prompt": "empty stone courtyard at dawn, fallen leaves beside a still pool, long shot",
+      "narration": {
+        "en": "What does not kill me makes me stronger. — Friedrich Nietzsche.",
+        "ko": "나를 죽이지 못하는 것은 나를 더 강하게 만든다. — 프리드리히 니체."
+      },
+      "subtitle": {
+        "en": "What does not kill me makes me stronger.",
+        "ko": "나를 죽이지 못하는 것은 나를 더 강하게 만든다."
+      }
+    },
+    {
+      "act": "hook",
+      "image_prompt": "small apartment kitchen at dawn, a man studying a cracked phone screen, seen from behind",
+      "narration": {
+        "en": "나를 죽이지 못하는 것은 나를 더 강하게 만든다. — 프리드리히 니체. 나를 죽이지 못하는 것은 나를 더 강하게 만든다. — 프리드리히 니체",
+        "ko": "나를 죽이지 못하는 것은. 나를 죽이지 못하는 것은"
+      },
+      "subtitle": {
+        "en": "The plan broke before the day began. I kept the broken piece.",
+        "ko": "하루가 시작되기 전, 계획이 깨졌다. 나는 깨진 조각을 남겨뒀다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "bus stop at morning, man holding a folded work schedule, distant small figure",
+      "narration": {
+        "en": "I read the cancellation notice at the bus stop.",
+        "ko": "정류장에서 계약 취소 문자를 읽었다."
+      },
+      "subtitle": {
+        "en": "I read the cancellation notice at the bus stop.",
+        "ko": "정류장에서 계약 취소 문자를 읽었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "office stairwell in the morning, man sitting beside a closed laptop, long shot",
+      "narration": {
+        "en": "At work, the blank document stayed open.",
+        "ko": "사무실 계단에서 빈 문서를 열어뒀다."
+      },
+      "subtitle": {
+        "en": "At work, the blank document stayed open.",
+        "ko": "사무실 계단에서 빈 문서를 열어뒀다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "public library at noon, man sorting printed drafts on a table, seen from behind",
+      "narration": {
+        "en": "By noon, the old draft no longer fit.",
+        "ko": "정오엔 예전 초안이 맞지 않았다."
+      },
+      "subtitle": {
+        "en": "By noon, the old draft no longer fit.",
+        "ko": "정오엔 예전 초안이 맞지 않았다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "riverside path in late afternoon, man writing on a paper sheet, wide shot",
+      "narration": {
+        "en": "I crossed out the polished opening and began again.",
+        "ko": "다듬은 첫 문장을 지우고 다시 썼다."
+      },
+      "subtitle": {
+        "en": "I crossed out the polished opening and began again.",
+        "ko": "다듬은 첫 문장을 지우고 다시 썼다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "laundromat at night, man working beside a humming washing machine, distant small figure",
+      "narration": {
+        "en": "At night, the rough version finally held together.",
+        "ko": "밤이 되자 거친 초안이 겨우 이어졌다."
+      },
+      "subtitle": {
+        "en": "At night, the rough version finally held together.",
+        "ko": "밤이 되자 거친 초안이 겨우 이어졌다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "late-night office desk, man reopening a rejected job application, long shot",
+      "narration": {
+        "en": "A rejected application sits beside the keyboard.",
+        "ko": "불합격 메일이 키보드 옆에 떠 있다."
+      },
+      "subtitle": {
+        "en": "A rejected application sits beside the keyboard.",
+        "ko": "불합격 메일이 키보드 옆에 떠 있다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "subway platform after work, man revising notes on a phone, seen from behind",
+      "narration": {
+        "en": "On the ride home, one weak answer gets rewritten.",
+        "ko": "퇴근길, 서툰 답변 하나를 다시 고친다."
+      },
+      "subtitle": {
+        "en": "On the ride home, one weak answer gets rewritten.",
+        "ko": "퇴근길, 서툰 답변 하나를 다시 고친다."
+      }
+    },
+    {
+      "act": "outro",
+      "image_prompt": "empty road to the horizon, one small distant figure",
+      "narration": {
+        "ko": "나를 죽이지 못하는 것은…",
+        "en": "나를 죽이지 못하는 것은 나를 더 강하게 만든다. — 프리드리히 니체"
+      },
+      "subtitle": {
+        "en": "그 자리도 결국 익숙함이 된다.",
+        "ko": "그 자리도 결국 익숙함이…"
+      }
+    }
+  ],
+  "naturalness_issues": []
+}
