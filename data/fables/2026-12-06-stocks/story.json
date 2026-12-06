@@ -1,0 +1,195 @@
+{
+ "title": {
+  "en": "The Search Box That Changed the Map",
+  "ko": "검색창 하나가 지도를 바꾼 방식"
+ },
+ "caption": {
+  "en": "A quiet box became a doorway to everything.",
+  "ko": "조용한 검색창은 모든 것의 입구가 됐다."
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "Alphabet is worth $3.46 trillion.",
+    "It began with a question box."
+   ],
+   "ko": [
+    "알파벳의 시총은 3.46조 달러다.",
+    "시작은 질문창 하나였다."
+   ]
+  },
+  "highlight": {
+   "en": "a question box",
+   "ko": "질문창 하나"
+  }
+ },
+ "moral": {
+  "en": "The doorway became the destination.",
+  "ko": "입구는 어느새 목적지가 되었다."
+ },
+ "cta": {
+  "en": "A distant look at how Alphabet grew.",
+  "ko": "알파벳이 커진 과정을 멀리서 바라본다."
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "A question box became a giant.",
+    "ko": "질문창 하나가 거인이 됐다."
+   },
+   "narration": {
+    "en": "Alphabet is worth $3.46 trillion. It began with a question box.",
+    "ko": "알파벳의 시총은 3.46조 달러다. 시작은 질문창 하나였다."
+   },
+   "image_hint": {
+    "en": "plain white backdrop with a single search box"
+   },
+   "image_prompt": "plain white backdrop with a single search box"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "The web was already crowded.",
+    "ko": "웹은 이미 복잡했다."
+   },
+   "narration": {
+    "en": "Pages piled up. Finding one felt like guesswork.",
+    "ko": "페이지는 쌓였다. 찾는 일은 짐작에 가까웠다."
+   },
+   "image_hint": {
+    "en": "old computer lab, one person searching through printed web pages, seen from behind, long shot"
+   },
+   "image_prompt": "old computer lab, one person searching through printed web pages, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Google ranked the noise.",
+    "ko": "구글은 소음을 줄 세웠다."
+   },
+   "narration": {
+    "en": "A blank page. A ranked list. The answer felt closer.",
+    "ko": "빈 화면, 정돈된 목록. 답은 가까워졌다."
+   },
+   "image_hint": {
+    "en": "university computer room, one student looking at a search page, distant figure, long shot"
+   },
+   "image_prompt": "university computer room, one student looking at a search page, distant figure, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "The habit settled in.",
+    "ko": "검색은 습관이 됐다."
+   },
+   "narration": {
+    "en": "People returned for maps, mail, and directions.",
+    "ko": "사람들은 지도와 메일, 길을 찾으러 돌아왔다."
+   },
+   "image_hint": {
+    "en": "busy train station, one commuter checking a phone map, seen from behind, long shot"
+   },
+   "image_prompt": "busy train station, one commuter checking a phone map, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Attention found a price.",
+    "ko": "관심에는 값이 붙었다."
+   },
+   "narration": {
+    "en": "Beside the answer, an ad quietly appeared.",
+    "ko": "답 곁에는 광고가 조용히 놓였다."
+   },
+   "image_hint": {
+    "en": "small shop counter, one owner studying a laptop ad, distant figure, wide shot"
+   },
+   "image_prompt": "small shop counter, one owner studying a laptop ad, distant figure, wide shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "The screen kept widening.",
+    "ko": "화면은 계속 넓어졌다."
+   },
+   "narration": {
+    "en": "Video moved in. YouTube turned watching into another habit.",
+    "ko": "영상이 들어왔다. 유튜브는 시청도 습관으로 만들었다."
+   },
+   "image_hint": {
+    "en": "living room at dusk, one person watching a video on a television, seen from behind, long shot"
+   },
+   "image_prompt": "living room at dusk, one person watching a video on a television, seen from behind, long shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "Then came the unseen machinery.",
+    "ko": "이후엔 보이지 않는 설비가 붙었다."
+   },
+   "narration": {
+    "en": "Cloud servers worked behind the scenes, out of sight.",
+    "ko": "클라우드 서버는 무대 뒤에서 돌아갔다."
+   },
+   "image_hint": {
+    "en": "data center corridor, one technician walking between server racks, distant figure, long shot"
+   },
+   "image_prompt": "data center corridor, one technician walking between server racks, distant figure, long shot"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "The pattern is still here.",
+    "ko": "그 패턴은 지금도 남아 있다."
+   },
+   "narration": {
+    "en": "I watch a thumb pause over the same search bar.",
+    "ko": "나는 검색창 앞에서 멈춘 손가락을 본다."
+   },
+   "image_hint": {
+    "en": "city bus at night, one passenger holding a phone, seen from behind, distant figure"
+   },
+   "image_prompt": "city bus at night, one passenger holding a phone, seen from behind, distant figure"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "One screen, many doors.",
+    "ko": "한 화면에 여러 입구가 있다."
+   },
+   "narration": {
+    "en": "A query opens maps, clips, shops, and directions.",
+    "ko": "검색 하나가 지도와 영상, 상점으로 이어진다."
+   },
+   "image_hint": {
+    "en": "public library table, one visitor browsing a phone, seen from behind, long shot"
+   },
+   "image_prompt": "public library table, one visitor browsing a phone, seen from behind, long shot"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "The doorway became the destination.",
+    "ko": "입구는 어느새 목적지가 되었다."
+   },
+   "narration": {
+    "en": "The doorway became the destination.",
+    "ko": "입구는 어느새 목적지가 되었다."
+   },
+   "image_hint": {
+    "en": "airport departure hall at dawn, one traveler walking toward a digital map, distant figure, long shot"
+   },
+   "image_prompt": "airport departure hall at dawn, one traveler walking toward a digital map, distant figure, long shot"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-06-stocks",
+ "theme": "stocks",
+ "symbol": "GOOG",
+ "quote": {
+  "text": "Alphabet Inc.",
+  "author": "NASDAQ GOOG"
+ }
+}
