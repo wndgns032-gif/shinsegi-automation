@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-07",
+  "theme": "growth",
+  "theme_label": "배움과 성장",
+  "quote": {
+    "id": "confucius-practice",
+    "author": {
+      "en": "Confucius",
+      "ko": "공자",
+      "zh-cn": "孔子",
+      "fr": "Confucius"
+    },
+    "text": {
+      "en": "To learn and then to practice it in due time — is that not a pleasure?",
+      "ko": "배우고 때때로 익히면, 또한 기쁘지 아니한가.",
+      "zh-cn": "学而时习之，不亦说乎。",
+      "fr": "Apprendre, puis mettre en pratique au moment voulu : n'est-ce pas une joie ?"
+    }
+  },
+  "title": {
+    "en": "Learning, Then Returning",
+    "ko": "배움은 다시 손댈 때 남는다"
+  },
+  "caption": {
+    "en": "Learning becomes real when it returns to practice.\n\n#fable #quotes #quoteoftheday #wisdom #motivation",
+    "ko": "배움은 다시 손댈 때 비로소 남는다.\n\n#명언 #오늘의명언 #우화 #위로 #동기부여"
+  },
+  "hook": {
+    "lines": {
+      "en": [
+        "I mistook understanding for learning.",
+        "The page proved otherwise."
+      ],
+      "ko": [
+        "나는 이해를 배움이라 여겼다.",
+        "다음 날, 책장이 달랐다."
+      ]
+    },
+    "highlight": {
+      "en": "The page proved otherwise.",
+      "ko": "다음 날, 책장이 달랐다."
+    }
+  },
+  "moral": {
+    "en": "What returns to practice stays.",
+    "ko": "다시 익힌 것이 내 안에 남는다."
+  },
+  "characters": "a man in his 30s, short black hair, tired eyes, plain grey shirt",
+  "cta": {
+    "en": "Follow @shinsegi.en — a new story every day",
+    "ko": "매일 새로운 이야기 @shinsegi.kr"
+  },
+  "scenes": [
+    {
+      "act": "quote",
+      "image_prompt": "quiet stone garden, empty wooden bench, dawn, long shot",
+      "narration": {
+        "ko": "배우고 때때로 익히면, 또한 기쁘지 아니한가. — 공자.",
+        "en": "To learn and then to practice it in due time — is that not a pleasure. — Confucius."
+      },
+      "subtitle": {
+        "en": "오늘의 문장 하나.",
+        "ko": "오늘의 문장 하나."
+      }
+    },
+    {
+      "act": "hook",
+      "image_prompt": "small apartment desk, open notebook, early morning, distant small figure writing seen from behind",
+      "narration": {
+        "en": "I mistook understanding for learning. The page proved otherwise",
+        "ko": "나는 이해를 배움이라 여겼다. 다음 날, 책장이 달랐다"
+      },
+      "subtitle": {
+        "en": "I mistook understanding for learning.",
+        "ko": "나는 이해를 배움이라 여겼다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "public library reading table, marked textbook, morning, distant small figure studying seen from behind",
+      "narration": {
+        "en": "I copied a new passage into my notebook.",
+        "ko": "나는 새 문장을 노트에 옮겨 적었다."
+      },
+      "subtitle": {
+        "en": "I copied a new passage into my notebook.",
+        "ko": "나는 새 문장을 노트에 옮겨 적었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "office meeting room, blank presentation screen, noon, distant small figure stumbling through notes seen from behind",
+      "narration": {
+        "en": "At work, the words slipped out of order.",
+        "ko": "회의에선 문장이 순서 없이 엉켰다."
+      },
+      "subtitle": {
+        "en": "At work, the words slipped out of order.",
+        "ko": "회의에선 문장이 순서 없이 엉켰다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "quiet cafe corner, untouched cup, afternoon, distant small figure staring at a notebook seen from behind",
+      "narration": {
+        "en": "I had read it, but not used it.",
+        "ko": "읽기는 했지만, 써본 적은 없었다."
+      },
+      "subtitle": {
+        "en": "I had read it, but not used it.",
+        "ko": "읽기는 했지만, 써본 적은 없었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "apartment stairwell landing, folded paper, evening, distant small figure quietly rehearsing seen from behind",
+      "narration": {
+        "en": "I returned to one sentence and said it aloud.",
+        "ko": "나는 한 문장으로 돌아가 소리 내 읽었다."
+      },
+      "subtitle": {
+        "en": "I returned to one sentence and said it aloud.",
+        "ko": "나는 한 문장으로 돌아가 소리 내 읽었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "rooftop laundry area, open notebook on a ledge, night, distant small figure writing seen from behind",
+      "narration": {
+        "en": "By night, the sentence had found its place.",
+        "ko": "밤이 되자 그 문장은 제자리를 찾았다."
+      },
+      "subtitle": {
+        "en": "By night, the sentence had found its place.",
+        "ko": "밤이 되자 그 문장은 제자리를 찾았다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "subway platform, phone showing language notes, evening commute, distant small figure reviewing notes seen from behind",
+      "narration": {
+        "en": "On the commute, I reopen yesterday’s notes.",
+        "ko": "퇴근길 전철에서 어제의 노트를 다시 편다."
+      },
+      "subtitle": {
+        "en": "On the commute, I reopen yesterday’s notes.",
+        "ko": "퇴근길 전철에서 어제의 노트를 다시 편다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "home kitchen table, laptop and handwritten draft, late night, distant small figure correcting a sentence seen from behind",
+      "narration": {
+        "en": "At home, I test one idea in a draft.",
+        "ko": "집에선 배운 생각 하나를 초안에 써본다."
+      },
+      "subtitle": {
+        "en": "At home, I test one idea in a draft.",
+        "ko": "집에선 배운 생각 하나를 초안에 써본다."
+      }
+    },
+    {
+      "act": "outro",
+      "image_prompt": "quiet riverside path, closed notebook on a bench, night, long shot",
+      "narration": {
+        "ko": "다시 익힌 것이 내 안에 남는다.",
+        "en": "What returns to practice stays."
+      },
+      "subtitle": {
+        "en": "그 자리도 결국 익숙함이 된다.",
+        "ko": "그 자리도 결국 익숙함이…"
+      }
+    }
+  ],
+  "naturalness_issues": []
+}
