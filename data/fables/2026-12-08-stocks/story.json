@@ -1,0 +1,195 @@
+{
+ "title": {
+  "en": "The Software That Stayed",
+  "ko": "자리를 지킨 소프트웨어"
+ },
+ "caption": {
+  "en": "Microsoft grew by becoming part of work that rarely stops.",
+  "ko": "마이크로소프트는 멈추기 어려운 일상에 들어섰다."
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "A screen went dark.",
+    "The work didn't stop."
+   ],
+   "ko": [
+    "화면 하나가 꺼졌다.",
+    "일은 멈추지 않았다."
+   ]
+  },
+  "highlight": {
+   "en": "The work didn't stop.",
+   "ko": "일은 멈추지 않았다."
+  }
+ },
+ "moral": {
+  "en": "The lasting tool is woven into the day.",
+  "ko": "오래 남는 도구는 하루에 스며든다."
+ },
+ "cta": {
+  "en": "More company stories, observed from a distance.",
+  "ko": "멀리서 바라본 기업의 이야기."
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "A screen went dark.",
+    "ko": "화면 하나가 꺼졌다."
+   },
+   "narration": {
+    "en": "The work didn't stop.",
+    "ko": "일은 멈추지 않았다."
+   },
+   "image_hint": {
+    "en": "dark office desk at evening, distant worker facing a blank monitor, seen from behind, long shot"
+   },
+   "image_prompt": "dark office desk at evening, distant worker facing a blank monitor, seen from behind, long shot"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "The old room remained.",
+    "ko": "오래된 방은 남아 있었다."
+   },
+   "narration": {
+    "en": "A company still needed its files.",
+    "ko": "회사는 여전히 문서가 필요했다."
+   },
+   "image_hint": {
+    "en": "quiet office archive room, one worker sorting paper folders, seen from behind, long shot"
+   },
+   "image_prompt": "quiet office archive room, one worker sorting paper folders, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "The desktop filled the desk.",
+    "ko": "책상 위엔 운영체제가 놓였다."
+   },
+   "narration": {
+    "en": "Windows became the familiar doorway.",
+    "ko": "윈도우는 익숙한 입구가 됐다."
+   },
+   "image_hint": {
+    "en": "home study with an old desktop computer, one person working at the desk, seen from behind, long shot"
+   },
+   "image_prompt": "home study with an old desktop computer, one person working at the desk, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Documents crossed every department.",
+    "ko": "문서는 부서마다 오갔다."
+   },
+   "narration": {
+    "en": "Office followed the daily paperwork.",
+    "ko": "오피스는 매일의 서류를 따라갔다."
+   },
+   "image_hint": {
+    "en": "corporate meeting room with papers and a laptop, one distant worker arranging documents, seen from behind, long shot"
+   },
+   "image_prompt": "corporate meeting room with papers and a laptop, one distant worker arranging documents, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Then the work moved online.",
+    "ko": "이후 일은 온라인으로 옮겨갔다."
+   },
+   "narration": {
+    "en": "The server room kept humming.",
+    "ko": "서버실은 계속 낮게 울렸다."
+   },
+   "image_hint": {
+    "en": "data center aisle under cool lights, one engineer walking between server racks, seen from behind, long shot"
+   },
+   "image_prompt": "data center aisle under cool lights, one engineer walking between server racks, seen from behind, long shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "The tool changed shape.",
+    "ko": "도구의 모양은 바뀌었다."
+   },
+   "narration": {
+    "en": "The same work found new rooms.",
+    "ko": "같은 일이 새 공간을 찾았다."
+   },
+   "image_hint": {
+    "en": "airport lounge beside a window, one traveler working on a laptop, seen from behind, long shot"
+   },
+   "image_prompt": "airport lounge beside a window, one traveler working on a laptop, seen from behind, long shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "A platform grew around it.",
+    "ko": "그 주변에 기반이 넓어졌다."
+   },
+   "narration": {
+    "en": "Tools, storage, and services gathered.",
+    "ko": "도구와 저장 공간이 함께 모였다."
+   },
+   "image_hint": {
+    "en": "university computer lab after class, one researcher at a workstation, seen from behind, long shot"
+   },
+   "image_prompt": "university computer lab after class, one researcher at a workstation, seen from behind, long shot"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "Now, the cloud is ordinary.",
+    "ko": "이제 클라우드는 일상이 됐다."
+   },
+   "narration": {
+    "en": "I watched files move without boxes.",
+    "ko": "나는 상자 없는 파일 이동을 봤다."
+   },
+   "image_hint": {
+    "en": "city library computer area, one person saving work on a laptop, seen from behind, long shot"
+   },
+   "image_prompt": "city library computer area, one person saving work on a laptop, seen from behind, long shot"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "At closing time, work remains.",
+    "ko": "문 닫을 무렵에도 일은 남는다."
+   },
+   "narration": {
+    "en": "A late shift opens the same tools.",
+    "ko": "야간 근무자는 익숙한 도구를 연다."
+   },
+   "image_hint": {
+    "en": "late-night hospital staff station, one worker typing at a computer, seen from behind, long shot"
+   },
+   "image_prompt": "late-night hospital staff station, one worker typing at a computer, seen from behind, long shot"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "Presence became the advantage.",
+    "ko": "자리를 지킨 것이 힘이 됐다."
+   },
+   "narration": {
+    "en": "The lasting tool is woven into the day.",
+    "ko": "오래 남는 도구는 하루에 스며든다."
+   },
+   "image_hint": {
+    "en": "subway station at dawn, one commuter checking a laptop bag while waiting, seen from behind, long shot"
+   },
+   "image_prompt": "subway station at dawn, one commuter checking a laptop bag while waiting, seen from behind, long shot"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-08-stocks",
+ "theme": "stocks",
+ "symbol": "MSFT",
+ "quote": {
+  "text": "Microsoft Corporation",
+  "author": "NASDAQ MSFT"
+ }
+}
