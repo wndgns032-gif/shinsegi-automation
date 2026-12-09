@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-09",
+  "theme": "hardship",
+  "theme_label": "고난과 역경",
+  "quote": {
+    "id": "hemingway-broken-places",
+    "author": {
+      "en": "Ernest Hemingway",
+      "ko": "어니스트 헤밍웨이",
+      "zh-cn": "海明威",
+      "fr": "Ernest Hemingway"
+    },
+    "text": {
+      "en": "The world breaks everyone, and afterward many are strong at the broken places.",
+      "ko": "세상은 누구나 부러뜨린다. 그러나 부러진 자리는 더 단단해진다.",
+      "zh-cn": "生活总会击垮所有人，但之后，许多人在破碎处变得坚强。",
+      "fr": "Le monde brise tout le monde, et ensuite beaucoup sont plus forts là où ils ont été brisés."
+    }
+  },
+  "title": {
+    "en": "Where the Break Holds",
+    "ko": "부러진 자리가 버티는 법"
+  },
+  "caption": {
+    "en": "Some breaks change how a thing carries weight.\n\n#fable #quotes #quoteoftheday #wisdom #motivation",
+    "ko": "부러진 자리는 무게를 견디는 방식을 바꾼다.\n\n#명언 #오늘의명언 #우화 #위로 #동기부여"
+  },
+  "hook": {
+    "lines": {
+      "en": [
+        "I thought the crack meant the end.",
+        "Then the weight found another way through."
+      ],
+      "ko": [
+        "나는 금이 끝을 뜻한다고 믿었다.",
+        "무게는 다른 길로 흘러갔다."
+      ]
+    },
+    "highlight": {
+      "en": "another way through",
+      "ko": "다른 길로 흘러갔다"
+    }
+  },
+  "moral": {
+    "en": "A break can become the place that bears the weight.",
+    "ko": "부러진 자리가 무게를 받치는 곳이 되기도 한다."
+  },
+  "characters": "a man in his 30s, short black hair, tired eyes, plain grey shirt",
+  "cta": {
+    "en": "Follow @shinsegi.en — a new story every day",
+    "ko": "매일 새로운 이야기 @shinsegi.kr"
+  },
+  "scenes": [
+    {
+      "act": "quote",
+      "image_prompt": "empty lakeside pier, still water at dawn, long shot",
+      "narration": {
+        "ko": "세상은 누구나 부러뜨린다. 그러나 부러진 자리는 더 단단해진다. — 어니스트 헤밍웨이.",
+        "en": "The world breaks everyone, and afterward many are strong at the broken places. — Ernest Hemingway."
+      },
+      "subtitle": {
+        "en": "오늘의 문장 하나.",
+        "ko": "오늘의 문장 하나."
+      }
+    },
+    {
+      "act": "hook",
+      "image_prompt": "narrow apartment kitchen, chipped ceramic cup on counter, distant small figure standing still",
+      "narration": {
+        "en": "I thought the crack meant the end. Then the weight found another way through",
+        "ko": "나는 금이 끝을 뜻한다고 믿었다. 무게는 다른 길로 흘러갔다"
+      },
+      "subtitle": {
+        "en": "A crack is not always the end.",
+        "ko": "금이 늘 끝은 아니었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "community garden shed, bent wooden trellis in morning light, seen from behind",
+      "narration": {
+        "en": "At morning, I built a trellis for beans.",
+        "ko": "아침에 콩 지지대를 세웠다."
+      },
+      "subtitle": {
+        "en": "I built a trellis at dawn.",
+        "ko": "아침부터 지지대를 세웠다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "open allotment garden, snapped trellis beside young bean vines, long shot",
+      "narration": {
+        "en": "By noon, the wind split its weakest joint.",
+        "ko": "정오쯤 바람이 약한 이음새를 갈랐다."
+      },
+      "subtitle": {
+        "en": "The wind split its weakest joint.",
+        "ko": "바람이 이음새를 갈랐다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "garden tool bench, scattered twine and broken wood in afternoon, distant small figure kneeling",
+      "narration": {
+        "en": "I left the pieces there, sure it was useless.",
+        "ko": "쓸모없다 여겨 조각을 그대로 뒀다."
+      },
+      "subtitle": {
+        "en": "I left the pieces untouched.",
+        "ko": "조각은 그대로 남았다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "rain-soaked greenhouse doorway, loose vines pressing against a cracked support, seen from behind",
+      "narration": {
+        "en": "Rain pulled the vines down against the split.",
+        "ko": "빗물이 덩굴을 갈라진 곳에 눌렀다."
+      },
+      "subtitle": {
+        "en": "Rain pressed vines against the break.",
+        "ko": "빗물이 덩굴을 눌렀다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "quiet backyard garden at night, trellis braced with twine and broken wood, long shot",
+      "narration": {
+        "en": "At night, I tied the broken ends together. The vines held.",
+        "ko": "밤에 부러진 끝을 묶었다. 덩굴은 버텼다."
+      },
+      "subtitle": {
+        "en": "I tied the broken ends. The vines held.",
+        "ko": "부러진 끝을 묶었다. 덩굴은 버텼다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "late-night home office, laptop beside an unfinished work report, distant small figure reviewing notes",
+      "narration": {
+        "en": "After a failed review, I reopened the report.",
+        "ko": "평가가 틀어진 뒤, 보고서를 다시 열었다."
+      },
+      "subtitle": {
+        "en": "I reopened the report after failure.",
+        "ko": "실패 뒤 보고서를 다시 열었다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "quiet commuter train platform at night, phone showing a revised work schedule, seen from behind",
+      "narration": {
+        "en": "I changed the plan around what had failed.",
+        "ko": "실패한 지점을 기준으로 계획을 바꿨다."
+      },
+      "subtitle": {
+        "en": "The plan changed around the failure.",
+        "ko": "실패를 중심으로 계획이 바뀌었다."
+      }
+    },
+    {
+      "act": "outro",
+      "image_prompt": "rooftop garden before sunrise, repaired trellis carrying bean vines, distant small figure watching",
+      "narration": {
+        "ko": "부러진 자리가 무게를 받치는 곳이 되기도 한다.",
+        "en": "A break can become the place that bears the weight."
+      },
+      "subtitle": {
+        "en": "그 자리도 결국 익숙함이 된다.",
+        "ko": "그 자리도 결국 익숙함이…"
+      }
+    }
+  ],
+  "naturalness_issues": []
+}
