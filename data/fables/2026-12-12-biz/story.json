@@ -1,0 +1,195 @@
+{
+ "title": {
+  "en": "A Failed Launch Left a Clue",
+  "ko": "실패한 출시가 남긴 단서"
+ },
+ "caption": {
+  "en": "One launch failed. The next decision came from the numbers it left behind.",
+  "ko": "출시는 실패했다. 다음 결정은 남겨진 숫자에서 나왔다."
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "The launch failed.",
+    "He kept the spreadsheet open."
+   ],
+   "ko": [
+    "출시는 실패했다.",
+    "그는 표를 닫지 않았다."
+   ]
+  },
+  "highlight": {
+   "en": "The launch failed.",
+   "ko": "출시는 실패했다."
+  }
+ },
+ "moral": {
+  "en": "A loss can leave a map.",
+  "ko": "손실도 지도가 될 수 있다."
+ },
+ "cta": {
+  "en": "What did the numbers reveal?",
+  "ko": "숫자는 무엇을 보여줬나."
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "The launch failed.",
+    "ko": "출시는 실패했다."
+   },
+   "narration": {
+    "en": "The launch failed.",
+    "ko": "출시는 실패했다."
+   },
+   "image_hint": {
+    "en": "empty pop-up shop after closing, distant founder standing among unsold boxes, seen from behind, long shot"
+   },
+   "image_prompt": "empty pop-up shop after closing, distant founder standing among unsold boxes, seen from behind, long shot"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "Orders barely came in.",
+    "ko": "주문은 거의 들어오지 않았다."
+   },
+   "narration": {
+    "en": "Orders barely came in.",
+    "ko": "주문은 거의 들어오지 않았다."
+   },
+   "image_hint": {
+    "en": "small startup office after sunset, one founder watching an inactive order screen, seen from behind, long shot"
+   },
+   "image_prompt": "small startup office after sunset, one founder watching an inactive order screen, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "The boxes stayed by the door.",
+    "ko": "상자는 문 옆에 남아 있었다."
+   },
+   "narration": {
+    "en": "The boxes stayed by the door.",
+    "ko": "상자는 문 옆에 남아 있었다."
+   },
+   "image_hint": {
+    "en": "warehouse loading bay in the morning, one founder counting unopened product boxes, distant figure, long shot"
+   },
+   "image_prompt": "warehouse loading bay in the morning, one founder counting unopened product boxes, distant figure, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "He opened the sales sheet.",
+    "ko": "그는 판매표를 열었다."
+   },
+   "narration": {
+    "en": "He opened the sales sheet.",
+    "ko": "그는 판매표를 열었다."
+   },
+   "image_hint": {
+    "en": "coworking space at night, one founder studying a laptop spreadsheet, seen from behind, long shot"
+   },
+   "image_prompt": "coworking space at night, one founder studying a laptop spreadsheet, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "One column stood out.",
+    "ko": "한 칸이 눈에 들어왔다."
+   },
+   "narration": {
+    "en": "Most visitors left without buying.",
+    "ko": "방문자는 대부분 구매 없이 나갔다."
+   },
+   "image_hint": {
+    "en": "quiet café table near closing, one founder marking printed sales data, seen from behind, long shot"
+   },
+   "image_prompt": "quiet café table near closing, one founder marking printed sales data, seen from behind, long shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "A few stayed on one page.",
+    "ko": "몇몇은 한 페이지에 머물렀다."
+   },
+   "narration": {
+    "en": "A few stayed on one page.",
+    "ko": "몇몇은 한 페이지에 머물렀다."
+   },
+   "image_hint": {
+    "en": "public library computer area in the afternoon, one founder comparing visitor notes, distant figure, long shot"
+   },
+   "image_prompt": "public library computer area in the afternoon, one founder comparing visitor notes, distant figure, long shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "He circled that page.",
+    "ko": "그는 그 페이지에 동그라미를 쳤다."
+   },
+   "narration": {
+    "en": "He circled that page.",
+    "ko": "그는 그 페이지에 동그라미를 쳤다."
+   },
+   "image_hint": {
+    "en": "university lecture hall after hours, one founder circling a chart on paper, seen from behind, long shot"
+   },
+   "image_prompt": "university lecture hall after hours, one founder circling a chart on paper, seen from behind, long shot"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "The loss had a shape.",
+    "ko": "손실에는 모양이 있었다."
+   },
+   "narration": {
+    "en": "The loss had a shape.",
+    "ko": "손실에는 모양이 있었다."
+   },
+   "image_hint": {
+    "en": "train station waiting area at dusk, one founder reviewing a marked spreadsheet, distant figure, long shot"
+   },
+   "image_prompt": "train station waiting area at dusk, one founder reviewing a marked spreadsheet, distant figure, long shot"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "Tonight, he changed one page.",
+    "ko": "오늘 밤, 그는 한 페이지를 바꿨다."
+   },
+   "narration": {
+    "en": "Tonight, he changed one page.",
+    "ko": "오늘 밤, 그는 한 페이지를 바꿨다."
+   },
+   "image_hint": {
+    "en": "shared workshop at night, one founder editing a product mockup on a laptop, seen from behind, long shot"
+   },
+   "image_prompt": "shared workshop at night, one founder editing a product mockup on a laptop, seen from behind, long shot"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "A loss can leave a map.",
+    "ko": "손실도 지도가 될 수 있다."
+   },
+   "narration": {
+    "en": "A loss can leave a map.",
+    "ko": "손실도 지도가 될 수 있다."
+   },
+   "image_hint": {
+    "en": "rooftop terrace before sunrise, one founder looking over the city with a folder in hand, distant figure, long shot"
+   },
+   "image_prompt": "rooftop terrace before sunrise, one founder looking over the city with a folder in hand, distant figure, long shot"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-12-biz",
+ "theme": "biz",
+ "theme_label": "불확실성을 다루는 법",
+ "quote": {
+  "text": "loss is information",
+  "author": "성공하는 사람의 마인드"
+ }
+}
