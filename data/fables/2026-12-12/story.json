@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-12",
+  "theme": "courage",
+  "theme_label": "도전과 용기",
+  "quote": {
+    "id": "jordan-failed-again",
+    "author": {
+      "en": "Michael Jordan",
+      "ko": "마이클 조던",
+      "zh-cn": "迈克尔·乔丹",
+      "fr": "Michael Jordan"
+    },
+    "text": {
+      "en": "I have failed over and over and over again in my life. And that is why I succeed.",
+      "ko": "나는 평생 수없이 실패했다. 그리고 그래서 성공했다.",
+      "zh-cn": "我一生中一次又一次地失败，这正是我成功的原因。",
+      "fr": "J'ai échoué encore et encore dans ma vie. Et c'est pour cela que je réussis."
+    }
+  },
+  "title": {
+    "en": "The Shape of Failure",
+    "ko": "실패가 남긴 모양"
+  },
+  "caption": {
+    "en": "A missed shot is still part of the work.\n\n#fable #quotes #quoteoftheday #wisdom #motivation",
+    "ko": "빗나간 슛도 연습의 일부다.\n\n#명언 #오늘의명언 #우화 #위로 #동기부여"
+  },
+  "hook": {
+    "lines": {
+      "en": [
+        "The court was empty.",
+        "My shots kept missing."
+      ],
+      "ko": [
+        "코트는 비어 있었다.",
+        "슛은 계속 빗나갔다."
+      ]
+    },
+    "highlight": {
+      "en": "kept missing",
+      "ko": "계속 빗나갔다"
+    }
+  },
+  "moral": {
+    "en": "Failure leaves a record of what needs changing.",
+    "ko": "실패는 무엇을 바꿀지 기록으로 남는다."
+  },
+  "characters": "a man in his 30s, short black hair, tired eyes, plain grey shirt",
+  "cta": {
+    "en": "Follow @shinsegi.en — a new story every day",
+    "ko": "매일 새로운 이야기 @shinsegi.kr"
+  },
+  "scenes": [
+    {
+      "act": "quote",
+      "image_prompt": "empty basketball court, ball beside the painted line, quiet dawn, long shot",
+      "narration": {
+        "en": "I have failed over and over and over again in my life. And that is why I succeed. — Michael Jordan.",
+        "ko": "나는 평생 수없이 실패했다. 그리고 그래서 성공했다. — 마이클 조던."
+      },
+      "subtitle": {
+        "en": "I failed over and over. That is why I succeeded. — Michael Jordan",
+        "ko": "나는 평생 수없이 실패했다. 그리고 그래서 성공했다. — 마이클 조던"
+      }
+    },
+    {
+      "act": "hook",
+      "image_prompt": "basketball court, loose ball near the hoop, dawn, distant small figure watching the rim",
+      "narration": {
+        "en": "The court was empty. My shots kept missing",
+        "ko": "코트는 비어 있었다. 슛은 계속 빗나갔다"
+      },
+      "subtitle": {
+        "en": "The court was empty. My shots kept missing.",
+        "ko": "코트는 비어 있었다. 슛은 계속 빗나갔다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "apartment hallway, gym bag by the door, early morning, seen from behind carrying a basketball",
+      "narration": {
+        "en": "I left before the building woke.",
+        "ko": "건물이 깨어나기 전, 나는 나섰다."
+      },
+      "subtitle": {
+        "en": "I left before the building woke.",
+        "ko": "건물이 깨어나기 전, 나는 나섰다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "outdoor basketball court, damp ball on the ground, morning, long shot of a man taking a shot",
+      "narration": {
+        "en": "The first shots fell short.",
+        "ko": "첫 슛은 림에도 닿지 않았다."
+      },
+      "subtitle": {
+        "en": "The first shots fell short.",
+        "ko": "첫 슛은 림에도 닿지 않았다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "city bus shelter, route map behind glass, late morning, distant small figure holding a basketball",
+      "narration": {
+        "en": "I blamed the wet ball, then my hands.",
+        "ko": "공을 탓하다가 손을 탓했다."
+      },
+      "subtitle": {
+        "en": "I blamed the wet ball, then my hands.",
+        "ko": "공을 탓하다가 손을 탓했다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "school gymnasium, scuffed floor beneath the hoop, afternoon, seen from behind adjusting a shot",
+      "narration": {
+        "en": "I shifted my feet and tried again.",
+        "ko": "발을 고쳐 딛고 다시 던졌다."
+      },
+      "subtitle": {
+        "en": "I shifted my feet and tried again.",
+        "ko": "발을 고쳐 딛고 다시 던졌다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "riverside basketball court, empty bench under the hoop, night, distant small figure retrieving a ball",
+      "narration": {
+        "en": "At night, the rim still refused me.",
+        "ko": "밤에도 림은 쉽게 허락하지 않았다."
+      },
+      "subtitle": {
+        "en": "At night, the rim still refused me.",
+        "ko": "밤에도 림은 쉽게 허락하지 않았다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "office meeting room, presentation screen with a draft chart, morning, seen from behind revising a laptop",
+      "narration": {
+        "en": "My presentation stalled in the meeting.",
+        "ko": "회의에서 내 발표는 막혀 버렸다."
+      },
+      "subtitle": {
+        "en": "My presentation stalled in the meeting.",
+        "ko": "회의에서 내 발표는 막혀 버렸다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "apartment kitchen table, marked-up notebook beside a laptop, evening, long shot of a man rewriting notes",
+      "narration": {
+        "en": "I kept the questions and rewrote the argument.",
+        "ko": "질문은 남기고 논리를 다시 썼다."
+      },
+      "subtitle": {
+        "en": "I kept the questions and rewrote the argument.",
+        "ko": "질문은 남기고 논리를 다시 썼다."
+      }
+    },
+    {
+      "act": "outro",
+      "image_prompt": "quiet basketball court, ball resting beneath the hoop, late night, distant small figure walking away",
+      "narration": {
+        "ko": "실패는 무엇을 바꿀지 기록으로 남는다.",
+        "en": "Failure leaves a record of what needs changing."
+      },
+      "subtitle": {
+        "en": "그 자리도 결국 익숙함이 된다.",
+        "ko": "그 자리도 결국 익숙함이…"
+      }
+    }
+  ],
+  "naturalness_issues": []
+}
