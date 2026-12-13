@@ -1,0 +1,195 @@
+{
+ "title": {
+  "en": "The Cost of Saying Yes",
+  "ko": "네라고 답한 대가"
+ },
+ "caption": {
+  "en": "A founder's calendar filled with other people's priorities.",
+  "ko": "창업자의 달력이 남의 우선순위로 채워졌다."
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "His calendar looked full.",
+    "His work hadn't moved."
+   ],
+   "ko": [
+    "달력은 꽉 차 있었다.",
+    "정작 일은 그대로였다."
+   ]
+  },
+  "highlight": {
+   "en": "His work hadn't moved.",
+   "ko": "정작 일은 그대로였다."
+  }
+ },
+ "moral": {
+  "en": "Focus showed up in what stayed unanswered.",
+  "ko": "집중은 답하지 않은 곳에 남아 있었다."
+ },
+ "cta": {
+  "en": "Which yes would you take back?",
+  "ko": "어떤 승낙을 되돌리고 싶은가."
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "A full calendar. No progress.",
+    "ko": "꽉 찬 달력. 멈춘 일."
+   },
+   "narration": {
+    "en": "His calendar was full. The work hadn't moved.",
+    "ko": "달력은 꽉 차 있었다. 정작 일은 그대로였다."
+   },
+   "image_hint": {
+    "en": "startup office calendar wall, one founder studying it, seen from behind, long shot"
+   },
+   "image_prompt": "startup office calendar wall, one founder studying it, seen from behind, long shot"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "One more request arrived.",
+    "ko": "요청이 하나 더 왔다."
+   },
+   "narration": {
+    "en": "A new request blinked on his screen.",
+    "ko": "화면에 새 요청이 깜박였다."
+   },
+   "image_hint": {
+    "en": "crowded train carriage at dusk, one founder reading a phone, distant figure, wide shot"
+   },
+   "image_prompt": "crowded train carriage at dusk, one founder reading a phone, distant figure, wide shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "He opened the meeting room.",
+    "ko": "그는 회의실 문을 열었다."
+   },
+   "narration": {
+    "en": "He pushed his notebook aside. The chairs filled.",
+    "ko": "노트를 옆으로 밀었다. 의자들이 찼다."
+   },
+   "image_hint": {
+    "en": "glass meeting room in a shared office, one founder arranging chairs, seen from behind, long shot"
+   },
+   "image_prompt": "glass meeting room in a shared office, one founder arranging chairs, seen from behind, long shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "The afternoon disappeared.",
+    "ko": "오후가 사라졌다."
+   },
+   "narration": {
+    "en": "The clock moved. His draft stayed open.",
+    "ko": "시계만 갔다. 초안은 그대로 열려 있었다."
+   },
+   "image_hint": {
+    "en": "public library study table in late afternoon, one founder watching a laptop, distant figure, wide shot"
+   },
+   "image_prompt": "public library study table in late afternoon, one founder watching a laptop, distant figure, wide shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Another favor took its place.",
+    "ko": "또 다른 부탁이 자리를 채웠다."
+   },
+   "narration": {
+    "en": "A favor landed where the first task belonged.",
+    "ko": "첫 작업 자리엔 부탁이 들어왔다."
+   },
+   "image_hint": {
+    "en": "busy cafe window seat at noon, one founder typing a reply, seen from behind, long shot"
+   },
+   "image_prompt": "busy cafe window seat at noon, one founder typing a reply, seen from behind, long shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "He noticed the untouched page.",
+    "ko": "그는 빈 페이지를 봤다."
+   },
+   "narration": {
+    "en": "He turned the page. Nothing was written.",
+    "ko": "페이지를 넘겼다. 아무것도 쓰이지 않았다."
+   },
+   "image_hint": {
+    "en": "rooftop terrace at sunset, one founder holding an open notebook, distant figure, wide shot"
+   },
+   "image_prompt": "rooftop terrace at sunset, one founder holding an open notebook, distant figure, wide shot"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "The cursor kept waiting.",
+    "ko": "커서만 기다리고 있었다."
+   },
+   "narration": {
+    "en": "He closed the extra tabs. One document remained.",
+    "ko": "불필요한 탭을 닫았다. 문서 하나만 남았다."
+   },
+   "image_hint": {
+    "en": "quiet coworking booth at night, one founder closing a laptop tab, seen from behind, long shot"
+   },
+   "image_prompt": "quiet coworking booth at night, one founder closing a laptop tab, seen from behind, long shot"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "The phone lit up again.",
+    "ko": "전화기가 다시 켜졌다."
+   },
+   "narration": {
+    "en": "The phone lit up beside his unfinished page.",
+    "ko": "미완성 페이지 옆에서 전화기가 켜졌다."
+   },
+   "image_hint": {
+    "en": "airport waiting area at night, one founder sitting beside an open laptop, distant figure, wide shot"
+   },
+   "image_prompt": "airport waiting area at night, one founder sitting beside an open laptop, distant figure, wide shot"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "This time, it stayed unanswered.",
+    "ko": "이번엔 답이 돌아가지 않았다."
+   },
+   "narration": {
+    "en": "He turned the phone face down. The cursor moved.",
+    "ko": "전화기를 엎어뒀다. 커서가 움직였다."
+   },
+   "image_hint": {
+    "en": "rooftop greenhouse at dawn, one founder writing at a small table, seen from behind, long shot"
+   },
+   "image_prompt": "rooftop greenhouse at dawn, one founder writing at a small table, seen from behind, long shot"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "Focus left some things unanswered.",
+    "ko": "집중은 몇 가지를 답 없이 두었다."
+   },
+   "narration": {
+    "en": "By morning, the page had filled. The phone stayed dark.",
+    "ko": "아침이 되자 페이지가 찼다. 전화기는 조용했다."
+   },
+   "image_hint": {
+    "en": "empty ferry deck at sunrise, one founder reading a filled notebook, distant figure, wide shot"
+   },
+   "image_prompt": "empty ferry deck at sunrise, one founder reading a filled notebook, distant figure, wide shot"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-14-biz",
+ "theme": "biz",
+ "theme_label": "집중 전략",
+ "quote": {
+  "text": "say no to almost everything",
+  "author": "성공하는 사람의 마인드"
+ }
+}
