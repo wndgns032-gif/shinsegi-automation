@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-14",
+  "theme": "growth",
+  "theme_label": "배움과 성장",
+  "quote": {
+    "id": "edison-10000ways",
+    "author": {
+      "en": "Thomas Edison",
+      "ko": "토마스 에디슨",
+      "zh-cn": "托马斯·爱迪生",
+      "fr": "Thomas Edison"
+    },
+    "text": {
+      "en": "I have not failed. I have just found ten thousand ways that will not work.",
+      "ko": "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다.",
+      "zh-cn": "我没有失败，我只是发现了一万种行不通的方法。",
+      "fr": "Je n'ai pas échoué. J'ai simplement trouvé dix mille façons qui ne fonctionnent pas."
+    }
+  },
+  "title": {
+    "en": "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. —.",
+    "ko": "나는 실패한 게 아니다…"
+  },
+  "caption": {
+    "en": "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. —.\n\n#fable #quotes #quoteoftheday #wisdom #motivation",
+    "ko": "나는 실패한 게 아니다…\n\n#명언 #오늘의명언 #우화 #위로 #동기부여"
+  },
+  "hook": {
+    "lines": {
+      "en": [
+        "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. —.",
+        "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. —."
+      ],
+      "ko": [
+        "나는 실패한 게 아니다…",
+        "나는 실패한 게 아니다…"
+      ]
+    },
+    "highlight": {
+      "en": "",
+      "ko": ""
+    }
+  },
+  "moral": {
+    "en": "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. —.",
+    "ko": "나는 실패한 게 아니다…"
+  },
+  "characters": "a man in his 30s, short black hair, tired eyes, plain grey shirt",
+  "cta": {
+    "en": "Follow @shinsegi.en — a new story every day",
+    "ko": "매일 새로운 이야기 @shinsegi.kr"
+  },
+  "scenes": [
+    {
+      "act": "quote",
+      "image_prompt": "quiet workshop, untouched workbench, dawn light, no people, long shot",
+      "narration": {
+        "en": "I have not failed. I have just found ten thousand ways that will not work. — Thomas Edison.",
+        "ko": "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. — 토마스 에디슨."
+      },
+      "subtitle": {
+        "en": "I have not failed. I have just found ten thousand ways that will not work. — Thomas Edison",
+        "ko": "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. — 토마스 에디슨"
+      }
+    },
+    {
+      "act": "hook",
+      "image_prompt": "workshop bench, silent prototype and open notebook, morning, a distant small figure inspecting the machine, wide shot",
+      "narration": {
+        "en": "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. —. 나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. —",
+        "ko": "나는 실패한 게 아니다. 나는 실패한 게 아니다"
+      },
+      "subtitle": {
+        "en": "The machine stayed silent. My notebook kept the evidence.",
+        "ko": "기계는 끝내 움직이지 않았다. 노트에는 흔적이 남아 있었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "garage workbench, scattered wire and lamp parts, early morning, a distant small figure assembling a prototype, long shot",
+      "narration": {
+        "en": "I began with a lamp and a bare wire.",
+        "ko": "아침, 나는 전선과 램프를 꺼냈다."
+      },
+      "subtitle": {
+        "en": "I began with a lamp and a bare wire.",
+        "ko": "아침, 나는 전선과 램프를 꺼냈다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "basement test room, dark lamp on a metal table, late morning, a distant small figure checking a switch, wide shot",
+      "narration": {
+        "en": "The first switch click brought no light.",
+        "ko": "첫 스위치 소리 뒤에도 불은 없었다."
+      },
+      "subtitle": {
+        "en": "The first switch click brought no light.",
+        "ko": "첫 스위치 소리 뒤에도 불은 없었다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "hardware store aisle, wire spools and glass jars, noon, a distant small figure comparing parts, long shot",
+      "narration": {
+        "en": "I changed the wire, then the glass.",
+        "ko": "나는 전선을 바꾸고 유리를 갈았다."
+      },
+      "subtitle": {
+        "en": "I changed the wire, then the glass.",
+        "ko": "나는 전선을 바꾸고 유리를 갈았다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "library study table, technical books and marked notebook, afternoon, a distant small figure tracing a diagram, wide shot",
+      "narration": {
+        "en": "The notes showed where heat escaped.",
+        "ko": "기록을 보니 열이 새는 곳이 보였다."
+      },
+      "subtitle": {
+        "en": "The notes showed where heat escaped.",
+        "ko": "기록을 보니 열이 새는 곳이 보였다."
+      }
+    },
+    {
+      "act": "fable",
+      "image_prompt": "night workshop, lamp glowing on a scarred workbench, night, a distant small figure adjusting a wire, seen from behind",
+      "narration": {
+        "en": "At night, I tried a shorter path.",
+        "ko": "밤이 되자, 나는 길을 짧게 이었다."
+      },
+      "subtitle": {
+        "en": "At night, I tried a shorter path.",
+        "ko": "밤이 되자, 나는 길을 짧게 이었다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "home office desk, laptop with a failed build log and notebook, evening, a distant small figure reviewing the screen, wide shot",
+      "narration": {
+        "en": "A failed build names the broken step.",
+        "ko": "빌드 실패 기록은 막힌 단계를 보여준다."
+      },
+      "subtitle": {
+        "en": "A failed build names the broken step.",
+        "ko": "빌드 실패 기록은 막힌 단계를 보여준다."
+      }
+    },
+    {
+      "act": "real",
+      "image_prompt": "late office meeting room, whiteboard with crossed-out diagrams, night, a distant small figure revising one sketch, long shot",
+      "narration": {
+        "en": "The next draft starts with what broke.",
+        "ko": "다음 초안은 깨진 부분에서 시작된다."
+      },
+      "subtitle": {
+        "en": "The next draft starts with what broke.",
+        "ko": "다음 초안은 깨진 부분에서 시작된다."
+      }
+    },
+    {
+      "act": "outro",
+      "image_prompt": "empty road to the horizon, one small distant figure",
+      "narration": {
+        "ko": "나는 실패한 게 아니다…",
+        "en": "나는 실패한 게 아니다. 작동하지 않는 방법을 만 가지 찾았을 뿐이다. —."
+      },
+      "subtitle": {
+        "en": "그 자리도 결국 익숙함이 된다.",
+        "ko": "그 자리도 결국 익숙함이…"
+      }
+    }
+  ],
+  "naturalness_issues": []
+}
