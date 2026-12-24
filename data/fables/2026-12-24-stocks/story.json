@@ -1,0 +1,205 @@
+{
+ "title": {
+  "en": "Broadcom from afar",
+  "ko": "멀리서 본 브로드컴"
+ },
+ "caption": {
+  "en": "시총 1.91조, 조용히 새긴 규모",
+  "ko": "시총 1.91조, 조용히 새긴 규모"
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "규모가 크면, 뒷모습만 보인다",
+    "맞춤 설계가 늘었다"
+   ],
+   "ko": [
+    "규모가 크면, 뒷모습만 보인다",
+    "맞춤 설계가 늘었다"
+   ]
+  },
+  "highlight": {
+   "en": "The machine grows in the back.",
+   "ko": "크기만 커진 뒤모습"
+  }
+ },
+ "moral": {
+  "en": "Size leaves only the back in view.",
+  "ko": "규모가 커지면 뒷모습만 남는다"
+ },
+ "cta": {
+  "en": "",
+  "ko": ""
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "first glance",
+    "ko": "처음의 시선"
+   },
+   "narration": {
+    "en": "티커 AVGO 브로드컴",
+    "ko": "티커 AVGO 브로드컴"
+   },
+   "image_hint": {
+    "en": "data center server rack, wide angle",
+    "ko": "데이터센터 서버랙, 광각"
+   },
+   "image_prompt": "data center server rack, wide angle"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "custom chip",
+    "ko": "맞춤 반도체"
+   },
+   "narration": {
+    "en": "데이터센터가 필요로 하는 것을 맞춰 만든다",
+    "ko": "데이터센터가 필요로 하는 것을 맞춰 만든다"
+   },
+   "image_hint": {
+    "en": "silicon wafer, close-up texture",
+    "ko": "실리콘 웨이퍼, 질감"
+   },
+   "image_prompt": "silicon wafer"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "software layer",
+    "ko": "소프트웨어층"
+   },
+   "narration": {
+    "en": "하드웨어 위에 소프트웨어가 얹어진다",
+    "ko": "하드웨어 위에 소프트웨어가 얹어진다"
+   },
+   "image_hint": {
+    "en": "circuit board with code snippets",
+    "ko": "회로 기판에 적힌 코드 조각"
+   },
+   "image_prompt": "circuit board with code snippets"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "three years of change",
+    "ko": "3년의 변화"
+   },
+   "narration": {
+    "en": "주가가 세 배가 되었다",
+    "ko": "주가가 세 배가 되었다"
+   },
+   "image_hint": {
+    "en": "stock chart line going up",
+    "ko": "오르는 주식 차트 선"
+   },
+   "image_prompt": "stock chart line going up"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "infra software",
+    "ko": "인프라 소프트웨어"
+   },
+   "narration": {
+    "en": "네트워크 연결, 스위칭, 라우팅",
+    "ko": "네트워크 연결, 스위칭, 라우팅"
+   },
+   "image_hint": {
+    "en": "ethernet cable plugged in",
+    "ko": "삽입된 이더넷 케이블"
+   },
+   "image_prompt": "ethernet cable plugged in"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "silence in the rack",
+    "ko": "랙 안의 침묵"
+   },
+   "narration": {
+    "en": "소음은 사라지고 불만만 켜져 있다",
+    "ko": "소음은 사라지고 불만만 켜져 있다"
+   },
+   "image_hint": {
+    "en": "server room dimly lit",
+    "ko": "미지근하게 켜진 서버룸"
+   },
+   "image_prompt": "server room dimly lit"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "customization pays off",
+    "ko": "맞춤이 대가를 치른다"
+   },
+   "narration": {
+    "en": "필요한 것만 남는다",
+    "ko": "필요한 것만 남는다"
+   },
+   "image_hint": {
+    "en": "custom chip prototype on a bench",
+    "ko": "벤치 위에 있는 맞춤형 프로토타입"
+   },
+   "image_prompt": "custom chip prototype on a bench"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "now, a quiet corner",
+    "ko": "지금, 조용한 구석"
+   },
+   "narration": {
+    "en": "구석에 서류 한 장이 쌓여 있다",
+    "ko": "구석에 서류 한 장이 쌓여 있다"
+   },
+   "image_hint": {
+    "en": "desk with a single paper",
+    "ko": "서류 한 장이 있는 책상"
+   },
+   "image_prompt": "desk with a single paper"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "the view from behind",
+    "ko": "뒤로부터의 시선"
+   },
+   "narration": {
+    "en": "큰 것의 뒷모습만 눈에 들어온다",
+    "ko": "큰 것의 뒷모습만 눈에 들어온다"
+   },
+   "image_hint": {
+    "en": "back of a large machine in a factory",
+    "ko": "공장 안 큰 기계의 뒷모습"
+   },
+   "image_prompt": "back of a large machine in a factory"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "what remains",
+    "ko": "남는 것"
+   },
+   "narration": {
+    "en": "크기는 뒷모습을 남긴다",
+    "ko": "크기는 뒷모습을 남긴다"
+   },
+   "image_hint": {
+    "en": "empty corridor ending in light",
+    "ko": "빛으로 끝나는 텅 빈 복도"
+   },
+   "image_prompt": "empty corridor ending in light"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-24-stocks",
+ "theme": "stocks",
+ "symbol": "AVGO",
+ "quote": {
+  "text": "Broadcom Inc.",
+  "author": "NASDAQ AVGO"
+ }
+}
