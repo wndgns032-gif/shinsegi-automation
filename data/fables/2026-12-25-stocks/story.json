@@ -1,0 +1,205 @@
+{
+ "title": {
+  "en": "Alphabet at a crossroads",
+  "ko": "알파벳, 갈림길에 서다"
+ },
+ "caption": {
+  "en": "A giant watching quiet changes",
+  "ko": "거대한 회사가 조용히 변하고 있다"
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "검색도 변하고 있다",
+    "유튜브도 변하고 있다"
+   ],
+   "ko": [
+    "검색도 변하고 있다",
+    "유튜브도 변하고 있다"
+   ]
+  },
+  "highlight": {
+   "en": "광고 제국, 가만히 있지 않다",
+   "ko": "광고 제국, 가만히 있지 않다"
+  }
+ },
+ "moral": {
+  "en": "크기는 버티는 힘이지만, 변하지 않으면 사라진다",
+  "ko": "크기는 버티는 힘이지만, 변하지 않으면 사라진다"
+ },
+ "cta": {
+  "en": "놓치지 마라",
+  "ko": "놓치지 마라"
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "광고의 제국",
+    "ko": "광고의 제국"
+   },
+   "narration": {
+    "en": "검색 광고에서 시작했다",
+    "ko": "검색 광고에서 시작했다"
+   },
+   "image_hint": {
+    "en": "street view of a downtown building at noon, large glass facade, people walking by",
+    "ko": "정오의 도심 거리, 큰 유리 facade, 사람들이 지나가는 모습"
+   },
+   "image_prompt": "street view of a downtown building at noon, large glass facade, people walking by"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "기술의 변화",
+    "ko": "기술의 변화"
+   },
+   "narration": {
+    "en": "사람들이 찾기 시작했다",
+    "ko": "사람들이 찾기 시작했다"
+   },
+   "image_hint": {
+    "en": "hand holding a smartphone, typing in a dark room, screen glows",
+    "ko": "어둠 속에서 스마트폰을 쥐고 typing 하는 손, 화면이 밝게 켜짐"
+   },
+   "image_prompt": "hand holding a smartphone, typing in a dark room, screen glows"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "검색의 변화",
+    "ko": "검색의 변화"
+   },
+   "narration": {
+    "en": "키워드가 변하고 있다",
+    "ko": "키워드가 변하고 있다"
+   },
+   "image_hint": {
+    "en": "computer screen showing search results, text scrolling up",
+    "ko": "검색 결과가 보이는 컴퓨터 화면, 텍스트가 위쪽으로 스크롤됨"
+   },
+   "image_prompt": "computer screen showing search results, text scrolling up"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "유튜브의 성장",
+    "ko": "유튜브의 성장"
+   },
+   "narration": {
+    "en": "동영상이 길어졌다",
+    "ko": "동영상이 길어졌다"
+   },
+   "image_hint": {
+    "en": " YouTube play button on a desk, red rectangle glowing, background blurred",
+    "ko": "desk 위의 YouTube 플레이 버튼, 빨간 사각형이 밝게 빛남, 배경 흐림"
+   },
+   "image_prompt": "YouTube play button on a desk, red rectangle glowing, background blurred"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "클라우드의 그림자",
+    "ko": "클라우드의 그림자"
+   },
+   "narration": {
+    "en": "돈이 이동하고 있다",
+    "ko": "돈이 이동하고 있다"
+   },
+   "image_hint": {
+    "en": "server room with blinking lights, dark space, rows of machines",
+    "ko": "불빛이 깜빡이는 서버룸, 어두운 공간, 기계들의 행"
+   },
+   "image_prompt": "server room with blinking lights, dark space, rows of machines"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "딜레마의 시작",
+    "ko": "딜레마의 시작"
+   },
+   "narration": {
+    "en": "옛것을 유지해야 한다",
+    "ko": "옛것을 유지해야 한다"
+   },
+   "image_hint": {
+    "en": "old map spread on a table, coffee cup next to it, light from a window",
+    "ko": "테이블 위에 펼쳐진 오래된 지도, 커피컵 옆에 있음, 창가에서 들어오는 빛"
+   },
+   "image_prompt": "old map spread on a table, coffee cup next to it, light from a window"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "새로운 길",
+    "ko": "새로운 길"
+   },
+   "narration": {
+    "en": "실험이 시작됐다",
+    "ko": "실험이 시작됐다"
+   },
+   "image_hint": {
+    "en": "lab beaker with liquid, bubbles rising, focus on liquid surface",
+    "ko": "시험관에 든 액체, 기포가 올라감, 액체 표면에 초점"
+   },
+   "image_prompt": "lab beaker with liquid, bubbles rising"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "거대한 변화의 무게",
+    "ko": "거대한 변화의 무게"
+   },
+   "narration": {
+    "en": "회사가 커졌다",
+    "ko": "회사가 커졌다"
+   },
+   "image_hint": {
+    "en": "empty highway at dawn, mist rising, long exposure shot",
+    "ko": "새벽 안개 낀 고속도로, 안개가 피어오름, long exposure 사진"
+   },
+   "image_prompt": "empty highway at dawn, mist rising, long exposure shot"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "오늘의 풍경",
+    "ko": "오늘의 풍경"
+   },
+   "narration": {
+    "en": "길이 나뉘었다",
+    "ko": "길이 나뉘었다"
+   },
+   "image_hint": {
+    "en": "forked road in a forest, morning light, two paths diverging",
+    "ko": "숲 속 갈라진 길, 아침光, 두 갈래로 나뉘는 길"
+   },
+   "image_prompt": "forked road in a forest, morning light, two paths diverging"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "길의 끝",
+    "ko": "길의 끝"
+   },
+   "narration": {
+    "en": "길은 이어진다",
+    "ko": "길은 이어진다"
+   },
+   "image_hint": {
+    "en": "single footstep on wet pavement, reflection of street light",
+    "ko": "젖은 아스팔트 위 한 발자국, 거리의 불빛 reflection"
+   },
+   "image_prompt": "single footstep on wet pavement, reflection of street light"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-25-stocks",
+ "theme": "stocks",
+ "symbol": "GOOG",
+ "quote": {
+  "text": "Alphabet Inc.",
+  "author": "NASDAQ GOOG"
+ }
+}
