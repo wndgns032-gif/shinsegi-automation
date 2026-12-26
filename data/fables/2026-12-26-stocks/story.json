@@ -1,0 +1,205 @@
+{
+ "title": {
+  "en": "TSLA 1.56조",
+  "ko": "TSLA 1.56조"
+ },
+ "caption": {
+  "en": "길을 잃고 멈춰선 풍경들",
+  "ko": "길을 잃고 멈춰선 풍경들"
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "준비는 끝이 없다",
+    "길은 계속된다"
+   ],
+   "ko": [
+    "준비는 끝이 없다",
+    "길은 계속된다"
+   ]
+  },
+  "highlight": {
+   "en": "차가 멈춘 길이 있다",
+   "ko": "차가 멈춘 길이 있다"
+  }
+ },
+ "moral": {
+  "en": "어디로 향하는가보다, 멈추는 시간이 더 중요하다",
+  "ko": "어디로 향하는가보다, 멈추는 시간이 더 중요하다"
+ },
+ "cta": {
+  "en": "",
+  "ko": ""
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "시작은 거대한 야망",
+    "ko": "시작은 거대한 야망"
+   },
+   "narration": {
+    "en": "목표는 멀리 있었다. 그가 만든 것은 세상을 바꾸는 것이었다.",
+    "ko": "목표는 멀리 있었다. 그가 만든 것은 세상을 바꾸는 것이었다."
+   },
+   "image_hint": {
+    "en": "factory exterior at sunrise, towering gates, empty parking lot",
+    "ko": "공장 입구 일출, 높은 게이트, 빈 주차장"
+   },
+   "image_prompt": "factory exterior at sunrise, towering gates, empty parking lot"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "길을 잃고 멈춤",
+    "ko": "길을 잃고 멈춤"
+   },
+   "narration": {
+    "en": "길은 서로 달랐다. 때로 거리는 멀어졌다.",
+    "ko": "길은 서로 달랐다. 때로 거리는 멀어졌다."
+   },
+   "image_hint": {
+    "en": "highway at dusk, headlights fading, desert stretch",
+    "ko": "해질녁 고속도로, 헤드라이트 흐려지는, 사막 구간"
+   },
+   "image_prompt": "highway at dusk, headlights fading, desert stretch"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "차가 서 있는 거리",
+    "ko": "차가 서 있는 거리"
+   },
+   "narration": {
+    "en": "차는 결국 서 있었다. 엔진음이 멈추고 침묵이 찾아왔다.",
+    "ko": "차는 결국 서 있었다. 엔진음이 멈추고 침묵이 찾아왔다."
+   },
+   "image_hint": {
+    "en": "empty street at night, one parked car, streetlights casting long shadows",
+    "ko": "밤 거 한대 서 있는 차, 가로등 긴 그림자"
+   },
+   "image_prompt": "empty street at night, one parked car, streetlights casting long shadows"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "시간이 흐르는 창문",
+    "ko": "시간이 흐르는 창문"
+   },
+   "narration": {
+    "en": "바깥은 흐릿해졌다. 그는 아무것도 보지 않고 창밖을 바라보았다.",
+    "ko": "바깥은 흐릿해졌다. 그는 아무것도 보지 않고 창밖을 바라보았다."
+   },
+   "image_hint": {
+    "en": "car window at night, rain droplets blurring city lights",
+    "ko": "차 유리에 비친 빗방울이 흐릿한 도시 불빛"
+   },
+   "image_prompt": "car window at night, rain droplets blurring city lights"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "반복되는 신호",
+    "ko": "반복되는 신호"
+   },
+   "narration": {
+    "en": "신호는 바뀌었다. 하지만 그는 움직이지 않았다.",
+    "ko": "신호는 바뀌었다. 하지만 그는 움직이지 않았다."
+   },
+   "image_hint": {
+    "en": "traffic light at intersection, red to green transition, no car moving",
+    "ko": "교차로 신호등 적색에서 녹색으로 전환, 차가 움직이지 않음"
+   },
+   "image_prompt": "traffic light at intersection, red to green transition, no car moving"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "새로운 길의 발견",
+    "ko": "새로운 길의 발견"
+   },
+   "narration": {
+    "en": "길은 다시 열렸다. 그는 서서히 속도를 올렸다.",
+    "ko": "길은 다시 열렸다. 그는 서서히 속도를 올렸다."
+   },
+   "image_hint": {
+    "en": "country road at dawn, mist lifting, lone car moving forward",
+    "ko": "새벽 나라길 안개 걷히며, 한 대 차 앞으로 나아감"
+   },
+   "image_prompt": "country road at dawn, mist lifting, lone car moving forward"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "조용한 재시동",
+    "ko": "조용한 재시동"
+   },
+   "narration": {
+    "en": "그는 silenzio를깨고 다시 움직였다. 방향은 여전히 멀었지만.",
+    "ko": "그는 silenzio를깨고 다시 움직였다. 방향은 여전히 멀었지만."
+   },
+   "image_hint": {
+    "en": "desert highway sunrise, car driving alone toward horizon",
+    "ko": "사막 고속도로 일출, 한 대 차 horizn towards"
+   },
+   "image_prompt": "desert highway sunrise, car driving alone toward horizon"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "멈추고 다시 시작하는 순간",
+    "ko": "멈추고 다시 시작하는 순간"
+   },
+   "narration": {
+    "en": "멈춤은 실패가 아니었다. 다음 선택의 시간이었다.",
+    "ko": "멈춤은 실패가 아니었다. 다음 선택의 시간이었다."
+   },
+   "image_hint": {
+    "en": "gas station at noon, car refueling, attendant looking on",
+    "ko": "낮 주유소, 주유하는 차, 정비사 sguardo"
+   },
+   "image_prompt": "gas station at noon, car refueling, attendant looking on"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "길 위에 선 현재",
+    "ko": "길 위에 선 현재"
+   },
+   "narration": {
+    "en": "지금 그는 여기서 걷고 있다. 길은 끝나지 않았다.",
+    "ko": "지금 그는 여기서 걷고 있다. 길은 끝나지 않았다."
+   },
+   "image_hint": {
+    "en": "highway middle distance, small car moving, wide sky above",
+    "ko": "고속도로 중거리, 작은 차움직임, 위 넓은 하늘"
+   },
+   "image_prompt": "highway middle distance, small car moving, wide sky above"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "길은 계속된다",
+    "ko": "길은 계속된다"
+   },
+   "narration": {
+    "en": "어디에 서 있든, 길은 계속된다.",
+    "ko": "어디에 서 있든, 길은 계속된다."
+   },
+   "image_hint": {
+    "en": "empty road stretching into distance, vanishing point",
+    "ko": "시야 끝으로 사라지는 빈 길, 소멸점"
+   },
+   "image_prompt": "empty road stretching into distance, vanishing point"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-26-stocks",
+ "theme": "stocks",
+ "symbol": "TSLA",
+ "quote": {
+  "text": "Tesla, Inc.",
+  "author": "NASDAQ TSLA"
+ }
+}
