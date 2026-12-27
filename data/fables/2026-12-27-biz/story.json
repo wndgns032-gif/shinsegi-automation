@@ -1,0 +1,197 @@
+{
+ "title": {
+  "en": "What Remains After a Breakdown",
+  "ko": "붕괴 이후에 남은 것"
+ },
+ "caption": {
+  "en": "A quiet look at what survives when plans fall apart",
+  "ko": "계획이 무너졌을 때 남는 것들의 잔상"
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "The plan fell apart.",
+    "I watched it happen.",
+    "There was no one to blame."
+   ],
+   "ko": [
+    "계획은 무너졌다.",
+    "나는 그것을 지켜보았다.",
+    "두고 둘 사람은 없었다."
+   ]
+  },
+  "highlight": {
+   "en": "post-mortem without blame",
+   "ko": "원인을 찾지 않고 끝맺음하기"
+  }
+ },
+ "moral": {
+  "en": "Blame ends where observation begins.",
+  "ko": "비판은 관찰에서 멈춘다."
+ },
+ "cta": {
+  "en": "",
+  "ko": ""
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "When the storm comes",
+    "ko": "폭풍이 지나가면"
+   },
+   "narration": {
+    "en": "The plan fell apart.",
+    "ko": "계획은 무너졌다."
+   },
+   "image_hint": {
+    "en": "empty office desk at night, moonlight on floor"
+   },
+   "image_prompt": "empty office desk at night, moonlight on floor"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "No one steps forward",
+    "ko": "사람 한 명이 앞장서지 않음"
+   },
+   "narration": {
+    "en": "No one claimed it.",
+    "ko": "누구도 그것을 주장했다."
+   },
+   "image_hint": {
+    "en": "conference room table, empty chairs facing each other"
+   },
+   "image_prompt": "conference room table, empty chairs facing each other"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Silence fills the room",
+    "ko": "침묵이 방을 채움"
+   },
+   "narration": {
+    "en": "The room went quiet.",
+    "ko": "방은 조용해졌다."
+   },
+   "image_hint": {
+    "en": "minimalist living room, one person sitting on floor"
+   },
+   "image_prompt": "minimalist living room, one person sitting on floor"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Time passes without action",
+    "ko": "행동 없이 시간만 흐름"
+   },
+   "narration": {
+    "en": "Days turned into weeks.",
+    "ko": "날들은 주가 되었다."
+   },
+   "image_hint": {
+    "en": "window, curtains moving with wind, morning light"
+   },
+   "image_prompt": "window, curtains moving with wind, morning light"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Dust gathers in corners",
+    "ko": "구석에 먼지가 쌓임"
+   },
+   "narration": {
+    "en": "Dust settled on the floor.",
+    "ko": "먼지가 바닥에 쌓였다."
+   },
+   "image_hint": {
+    "en": "sunbeam in empty room, dust motes floating"
+   },
+   "image_prompt": "sunbeam in empty room, dust motes floating"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "I stopped looking for fault",
+    "ko": "나는 원인을 찾지 않기로 멈춤"
+   },
+   "narration": {
+    "en": "I stopped asking who.",
+    "ko": "나는 누구에게 물었다."
+   },
+   "image_hint": {
+    "en": "hand brushing dust off a book"
+   },
+   "image_prompt": "hand brushing dust off a book"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "What remains is mine",
+    "ko": "남아있는 것은 나의 몫"
+   },
+   "narration": {
+    "en": "Only what I chose to keep.",
+    "ko": "내가 남긴 것뿐이다."
+   },
+   "image_hint": {
+    "en": "person holding a single photograph"
+   },
+   "image_prompt": "person holding a single photograph"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "Morning light enters",
+    "ko": "아침빛이 들어옴"
+   },
+   "narration": {
+    "en": "Light came through the window.",
+    "ko": "빛이 창으로 들어왔다."
+   },
+   "image_hint": {
+    "en": "sunlight beam in empty room, no people"
+   },
+   "image_prompt": "sunlight beam in empty room, no people"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "A single object on the table",
+    "ko": "테이블 위에 하나의 물체"
+   },
+   "narration": {
+    "en": "One mug stood on the table.",
+    "ko": "테이블 위에 머그잔 하나가 서 있었다."
+   },
+   "image_hint": {
+    "en": "coffee mug on wooden table, morning light"
+   },
+   "image_prompt": "coffee mug on wooden table, morning light"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "No one is to blame.",
+    "ko": "누구도 비난할 수 없음"
+   },
+   "narration": {
+    "en": "It just happened.",
+    "ko": "그냥 일어났다."
+   },
+   "image_hint": {
+    "en": "empty chair by the window, sunset outside"
+   },
+   "image_prompt": "empty chair by the window, sunset outside"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-27-biz",
+ "theme": "biz",
+ "theme_label": "실패를 다루는 법",
+ "quote": {
+  "text": "post-mortem without blame",
+  "author": "성공하는 사람의 마인드"
+ }
+}
