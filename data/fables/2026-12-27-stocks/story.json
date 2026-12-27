@@ -1,0 +1,195 @@
+{
+ "title": {
+  "en": "Microsoft's Long Climb",
+  "ko": "마이크로소프트의 긴 부상"
+ },
+ "caption": {
+  "en": "A long climb is not a sprint.",
+  "ko": "긴 부상은 단거리가 아니다."
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "사는 게 고된 일이다.",
+    "회사는 저 멀리 있다."
+   ],
+   "ko": [
+    "사는 게 고된 일이다.",
+    "회사는 저 멀리 있다."
+   ]
+  },
+  "highlight": {
+   "en": "there is a distance",
+   "ko": "거리가 있다"
+  }
+ },
+ "moral": {
+  "en": "the climb is the point.",
+  "ko": "오름이 목적이다."
+ },
+ "cta": {
+  "en": "",
+  "ko": ""
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "corporate reaches upward",
+    "ko": "기업이 하늘을 향해 뻗는다"
+   },
+   "narration": {
+    "en": "the building stands in redmond",
+    "ko": "건물은 레드몬드에 서 있다"
+   },
+   "image_hint": {
+    "en": "modern office building at sunset, wide angle, no people"
+   },
+   "image_prompt": "modern office building at sunset, wide angle, no people"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "growth is slow",
+    "ko": "성장은 느리다"
+   },
+   "narration": {
+    "en": "time passes in quiet offices",
+    "ko": "시간은 조용한 사무실에서 흐른다"
+   },
+   "image_hint": {
+    "en": "empty hallway with dim fluorescent lights"
+   },
+   "image_prompt": "empty hallway with dim fluorescent lights"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "cloud services expand",
+    "ko": "클라우드 서비스가 확장된다"
+   },
+   "narration": {
+    "en": "servers hum in data centers",
+    "ko": "서버가 데이터센터에서 웅웅댄다"
+   },
+   "image_hint": {
+    "en": "row of server racks glowing blue in a dark room"
+   },
+   "image_prompt": "row of server racks glowing blue in a dark room"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "products ship across oceans",
+    "ko": "제품이 바다를 건너 Ship한다"
+   },
+   "narration": {
+    "en": "boxes are packed in warehouses",
+    "ko": "상자가 창고에 포장된다"
+   },
+   "image_hint": {
+    "en": "conveyor belt moving packages in a busy warehouse"
+   },
+   "image_prompt": "conveyor belt moving packages in a busy warehouse"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "employees work at desks",
+    "ko": "직원들이 책상에서 일한다"
+   },
+   "narration": {
+    "en": "hands type on keyboards under monitors",
+    "ko": "손이 모니터 아래 키보드를 두드린다"
+   },
+   "image_hint": {
+    "en": "person typing at a desk, window visible in background"
+   },
+   "image_prompt": "person typing at a desk, window visible in background"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "software becomes infrastructure",
+    "ko": "소프트웨어가 인프라가 된다"
+   },
+   "narration": {
+    "en": "code writes itself into the backbone of the world",
+    "ko": "코드가 세계의 척추에 스스로를 쓴다"
+   },
+   "image_hint": {
+    "en": "fingers typing on a glowing screen in the dark"
+   },
+   "image_prompt": "fingers typing on a glowing screen in the dark"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "gaming consoles sit on shelves",
+    "ko": "게임 콘솔이 선반에 앉아 있다"
+   },
+   "narration": {
+    "en": "a child turns on an Xbox in a living room",
+    "ko": "어린이가 거실의 Xbox를 켜는다"
+   },
+   "image_hint": {
+    "en": "Xbox console on a TV stand, controller beside it"
+   },
+   "image_prompt": "Xbox console on a TV stand, controller beside it"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "foundation is old, skin is new",
+    "ko": "기반은 오래되고 표피는 새롭다"
+   },
+   "narration": {
+    "en": "windows run on computers from ten years ago",
+    "ko": "윈도우는 10년 전 컴퓨터에서 구동된다"
+   },
+   "image_hint": {
+    "en": "laptop screen showing an old windows logo"
+   },
+   "image_prompt": "laptop screen showing an old windows logo"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "a view from the ground looking up",
+    "ko": "지면에서 올려다본 풍경"
+   },
+   "narration": {
+    "en": "i look up at the logo, it is high",
+    "ko": "나는 로고를 올려다본다. 그것은 높다."
+   },
+   "image_hint": {
+    "en": "person looking up at a building facade, silhouette"
+   },
+   "image_prompt": "person looking up at a building facade, silhouette"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "distance takes time",
+    "ko": "거리는 시간이 필요하다"
+   },
+   "narration": {
+    "en": "the top is not reached by wishing",
+    "ko": "정상은 바람에 도달하는 것이 아니다"
+   },
+   "image_hint": {
+    "en": "hiker looking at a distant mountain peak, small in the frame"
+   },
+   "image_prompt": "hiker looking at a distant mountain peak, small in the frame"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-27-stocks",
+ "theme": "stocks",
+ "symbol": "MSFT",
+ "quote": {
+  "text": "Microsoft Corporation",
+  "author": "NASDAQ MSFT"
+ }
+}
