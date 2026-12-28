@@ -1,0 +1,196 @@
+{
+ "title": {
+  "en": "Meta: The Market's Mirror",
+  "ko": "메타: 시장의 거울"
+ },
+ "caption": {
+  "en": "AI의 확장과 기업의 뒷모습",
+  "ko": "AI 확장과 기업의 뒷모습"
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "무엇이 남는가?",
+    "자리만 남았다"
+   ],
+   "ko": [
+    "무엇이 남는가",
+    "자리만 남았다"
+   ]
+  },
+  "highlight": {
+   "en": "성공의 뒷면",
+   "ko": "성공의 뒷면"
+  }
+ },
+ "moral": {
+  "en": "자리는 남겨두는 것이다.",
+  "ko": "자리는 남겨두는 것이다."
+ },
+ "cta": {
+  "en": "",
+  "ko": ""
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "시장의 시작",
+    "ko": "시장의 시작"
+   },
+   "narration": {
+    "en": "숫자는 눈부시다.",
+    "ko": "눈부시게 번지다."
+   },
+   "image_hint": {
+    "en": "stock ticker scrolling on a dark screen",
+    "ko": "어두운 화면 위 스크롤링 티커"
+   },
+   "image_prompt": "stock ticker scrolling on a dark screen"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "의심의 순간",
+    "ko": "의심의 순간"
+   },
+   "narration": {
+    "en": "사람들은믿지 않았다.",
+    "ko": "사람들이 믿지 않았다."
+   },
+   "image_hint": {
+    "en": "crowd looking at a falling chart, backs to camera",
+    "ko": "바닥으로 떨어지는 차트 바라보며 등 돌려선 사람들"
+   },
+   "image_prompt": "crowd looking at a falling chart, backs to camera"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "제품의 확장",
+    "ko": "제품의 확장"
+   },
+   "narration": {
+    "en": "손안에 들어온 네트워크",
+    "ko": "손안에 들어온 네트워크"
+   },
+   "image_hint": {},
+   "image_prompt": "cluttered desk by a window at night, one person sitting at it, seen from behind"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "투자의 무게",
+    "ko": "투자의 무게"
+   },
+   "narration": {
+    "en": "AI를 둘러싼 갈림길",
+    "ko": "AI를 둘러싼 갈림길"
+   },
+   "image_hint": {},
+   "image_prompt": "cluttered desk by a window at night, one person sitting at it, seen from behind"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "시간의 흐름",
+    "ko": "시간의 흐름"
+   },
+   "narration": {
+    "en": "처음과 다른 풍경",
+    "ko": "처음과 다른 풍경"
+   },
+   "image_hint": {},
+   "image_prompt": "cluttered desk by a window at night, one person sitting at it, seen from behind"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "방향의 전환",
+    "ko": "방향의 전환"
+   },
+   "narration": {
+    "en": "눈에 보이지 않았던 것이 보인다.",
+    "ko": "눈에 보이지 않았던 것이 보인다."
+   },
+   "image_hint": {
+    "en": "a person walking through a dark corridor, light ahead",
+    "ko": "어둠의 복도를 걸으며 앞쪽 빛"
+   },
+   "image_prompt": "a person walking through a dark corridor, light ahead"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "바뀐 풍경",
+    "ko": "바뀐 풍경"
+   },
+   "narration": {
+    "en": "자리만 바뀌었다.",
+    "ko": "자리만 바뀌었다."
+   },
+   "image_hint": {
+    "en": "empty office space at dusk, long shadows",
+    "ko": "황혼의 사무실, 긴 그림자"
+   },
+   "image_prompt": "empty office space at dusk, long shadows"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "현실로 돌아오다",
+    "ko": "현실로 돌아오다"
+   },
+   "narration": {
+    "en": "사람은 여전히 연결한다.",
+    "ko": "사람은 여전히 연결한다."
+   },
+   "image_hint": {
+    "en": "person sitting alone at a table, looking at a screen",
+    "ko": "테이블에 홀로 앉아 화면을 보는 사람"
+   },
+   "image_prompt": "person sitting alone at a table, looking at a screen"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "오늘의 풍경",
+    "ko": "오늘의 풍경"
+   },
+   "narration": {
+    "en": "자리만 남았다.",
+    "ko": "자리만 남았다."
+   },
+   "image_hint": {
+    "en": "desk with a laptop and a window, night outside",
+    "ko": "노트북과 창문, 바깥은 밤"
+   },
+   "image_prompt": "desk with a laptop and a window, night outside"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "끝은 시작의 자리",
+    "ko": "끝은 시작의 자리"
+   },
+   "narration": {
+    "en": "남은 것은 자리지 돈은 흐름이다.",
+    "ko": "남은 것은 자리지 돈은 흐름이다."
+   },
+   "image_hint": {
+    "en": "an empty chair by the window, street lights beyond",
+    "ko": "창가 빈 의장 바깥 가로등"
+   },
+   "image_prompt": "an empty chair by the window, street lights beyond"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-28-stocks",
+ "theme": "stocks",
+ "symbol": "META",
+ "quote": {
+  "text": "Meta Platforms, Inc.",
+  "author": "NASDAQ META"
+ }
+}
