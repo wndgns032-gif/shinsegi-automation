@@ -1,0 +1,195 @@
+{
+ "title": {
+  "en": "The Architect of Convenience",
+  "ko": "편리함의 건축가"
+ },
+ "caption": {
+  "en": "$2.96 trillion. Convenience built from scratch.",
+  "ko": "시가총액 2.96조 달러. 처음부터 쌓아 올린 편리함."
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "한 번에 한 박스씩.",
+    "세상이 변했다."
+   ],
+   "ko": [
+    "박스 하나씩, 한 박스씩.",
+    "세상이 변했다."
+   ]
+  },
+  "highlight": {
+   "en": "Seattle garage to global empire",
+   "ko": "시애틀 차고에서 글로벌 제국까지"
+  }
+ },
+ "moral": {
+  "en": "Scale is not magic. It is just habit.",
+  "ko": "규모는 마법이 아니다. 습관이다."
+ },
+ "cta": {
+  "en": "",
+  "ko": ""
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "A garage in Seattle",
+    "ko": "시애틀 차고"
+   },
+   "narration": {
+    "en": "Boxes stacked to the ceiling. A young Jeff Bezos packing books.",
+    "ko": "천장까지 쌓인 상자. 책을 포장하는 젊은 제프 베이조스."
+   },
+   "image_hint": {
+    "en": "old garage interior, wooden floor, piles of boxes, seen from corner"
+   },
+   "image_prompt": "old garage interior, wooden floor, piles of boxes, seen from corner"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "The internet was rare",
+    "ko": "인터넷은 드물었다"
+   },
+   "narration": {
+    "en": "People doubted buying books online. It felt risky.",
+    "ko": "온라인으로 책을 사다니. 사람들은 의심했다. 위험해 보였다."
+   },
+   "image_hint": {
+    "en": "1990s living room, old TV, person looking confused at monitor"
+   },
+   "image_prompt": "1990s living room, old TV, person looking confused at monitor"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Books became the first product",
+    "ko": "첫 제품은 책"
+   },
+   "narration": {
+    "en": "Books had no color to return. Easy to ship. He started there.",
+    "ko": "책은 색상이 없어 반품하기 쉽다. 배송도 쉽다. 그래서 그는 거기서 시작했다."
+   },
+   "image_hint": {
+    "en": "stack of vintage books, open on a wooden table, spine visible"
+   },
+   "image_prompt": "stack of vintage books, open on a wooden table, spine visible"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Customer reviews appeared",
+    "ko": "고객 리뷰가 나타났다"
+   },
+   "narration": {
+    "en": "People wrote star ratings. It felt like a town square. Trust grew slowly.",
+    "ko": "사람들이 별점을 적었다. 동네 광장 같았다. 신뢰는 천천히 자랐다."
+   },
+   "image_hint": {
+    "en": "vintage computer screen, text: 5 star review, typing cursor blinking"
+   },
+   "image_prompt": "vintage computer screen, text: 5 star review, typing cursor blinking"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "Expansion beyond books",
+    "ko": "책 beyond 확장"
+   },
+   "narration": {
+    "en": "Music, then clothes, then everything. The aisle grew wider.",
+    "ko": "음악, 그다음 옷, 그리고 모든 것. 통로 widened."
+   },
+   "image_hint": {
+    "en": "warehouse shelves, endless rows of various products, bright lights"
+   },
+   "image_prompt": "warehouse shelves, endless rows of various products, bright lights"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "AWS was born from need",
+    "ko": "AWS는 필요로부터"
+   },
+   "narration": {
+    "en": "Internal tools needed scale. They sold it to others. The profit margin soared.",
+    "ko": "내부 툴이 스케일이 필요했다. 이를 다른 이들에게 팔았다. 이익률이 솟구쳤다."
+   },
+   "image_hint": {
+    "en": "server room with blinking lights, cat6 cables snaking across floor"
+   },
+   "image_prompt": "server room with blinking lights, cat6 cables snaking across floor"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "Prime changed everything",
+    "ko": "프라임이 모든 것을 바꾸다"
+   },
+   "narration": {
+    "en": "Fast shipping became the promise. People stayed. Revenue climbed.",
+    "ko": "빠른 배송이 약속이 됐다. 사람들은 남았다. 매출이 올랐다."
+   },
+   "image_hint": {
+    "en": "porch at daytime, Amazon box sitting, sunlight on it"
+   },
+   "image_prompt": "porch at daytime, Amazon box sitting, sunlight on it"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "Cloud powers the world",
+    "ko": "클라우드가 세상을 구동"
+   },
+   "narration": {
+    "en": "AWS runs Netflix. Startups rely on it. It is invisible but essential.",
+    "ko": "AWS가 Netflix를 구동한다. 스타트업은 이를 의존한다. 보이지 않지만 필수적이다."
+   },
+   "image_hint": {
+    "en": "dark room, multiple computer screens, code running, night"
+   },
+   "image_prompt": "dark room, multiple computer screens, code running, night"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "A package arrives at your door",
+    "ko": "문앞에 도착한 패키지"
+   },
+   "narration": {
+    "en": "You hear the knock. You open the box. It feels normal now.",
+    "ko": "노크를 듣는다. 상자를 연다. 이제 평범해 보인다."
+   },
+   "image_hint": {
+    "en": "doorstep, Amazon box, hand reaching out, morning light"
+   },
+   "image_prompt": "doorstep, Amazon box, hand reaching out, morning light"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "Convenience is accumulated choice",
+    "ko": "편리함은 축적된 선택"
+   },
+   "narration": {
+    "en": "Every box left a decision. A billion choices later, it is the new normal.",
+    "ko": "모든 상자는 하나를 결정하게 했다. 수십억 선택 후, 이는 새로운 normal이 됐다."
+   },
+   "image_hint": {
+    "en": "empty chair by a window, evening light, silence"
+   },
+   "image_prompt": "empty chair by a window, evening light, silence"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-29-stocks",
+ "theme": "stocks",
+ "symbol": "AMZN",
+ "quote": {
+  "text": "Amazon.com, Inc.",
+  "author": "NASDAQ AMZN"
+ }
+}
