@@ -1,0 +1,197 @@
+{
+ "title": {
+  "en": "NVIDIA's rise",
+  "ko": "NVIDIA의 상승"
+ },
+ "caption": {
+  "en": "TIPS17",
+  "ko": "TIPS17"
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "그때의 광경이 선하다.",
+    "거대한 한 조각이 놓인다.",
+    "그리고 흐름이 변한다."
+   ],
+   "ko": [
+    "그때의 광경이 선하다.",
+    "거대한 한 조각이 놓인다.",
+    "그리고 흐름이 변한다."
+   ]
+  },
+  "highlight": {
+   "en": "a giant tile placed",
+   "ko": "거대한 타일 하나가 놓인"
+  }
+ },
+ "moral": {
+  "en": "a structure builds itself when no one watches",
+  "ko": "아무도 보지 않을 때 구조가 저절로 형성된다"
+ },
+ "cta": {
+  "en": "watch quietly",
+  "ko": "조용히 지켜보라"
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "TIPS17 NVIDIA",
+    "ko": "TIPS17 NVIDIA"
+   },
+   "narration": {
+    "en": "TIPS17 NVIDIA",
+    "ko": "TIPS17 NVIDIA"
+   },
+   "image_hint": {
+    "en": "server room with blinking lights, wide angle, night"
+   },
+   "image_prompt": "server room with blinking lights, wide angle, night"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "betting on something unseen",
+    "ko": "아무것도 보이지 않는 곳에 베팅"
+   },
+   "narration": {
+    "en": "도면을 읽지 않은 채 판을 벌였다.",
+    "ko": "도면을 읽지 않은 채 판을 벌였다."
+   },
+   "image_hint": {
+    "en": "empty conference room, projector screen, night"
+   },
+   "image_prompt": "empty conference room, projector screen, night"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "compute grows quiet",
+    "ko": "컴퓨트가 고요해진다"
+   },
+   "narration": {
+    "en": "빛이 스며드는 창문 앞에서",
+    "ko": "빛이 스며드는 창문 앞에서"
+   },
+   "image_hint": {
+    "en": "window light at dusk, empty street"
+   },
+   "image_prompt": "window light at dusk, empty street"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "engine humming in the dark",
+    "ko": "어둠 속 엔진 소리"
+   },
+   "narration": {
+    "en": "쿨러가 도는 소리만 남는다.",
+    "ko": "쿨러가 도는 소리만 남는다."
+   },
+   "image_hint": {
+    "en": "computer fan spinning, macro shot"
+   },
+   "image_prompt": "computer fan spinning, macro shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "silence fills the lab",
+    "ko": "연구실이 침묵에 찬다"
+   },
+   "narration": {
+    "en": "아무도 말하지 않았지만 모두가 알았다.",
+    "ko": "아무도 말하지 않았지만 모두가 알았다."
+   },
+   "image_hint": {
+    "en": "dark laboratory, empty benches"
+   },
+   "image_prompt": "dark laboratory, empty benches"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "a pattern emerges from nowhere",
+    "ko": "어디선가 패턴이 나타난다"
+   },
+   "narration": {
+    "en": "잡동사니가 질서를 갖춰간다.",
+    "ko": "잡동사니가 질서를 갖춰간다."
+   },
+   "image_hint": {
+    "en": "circuit board pattern, close up"
+   },
+   "image_prompt": "circuit board pattern"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "quiet becomes loud",
+    "ko": "침묵이 커진다"
+   },
+   "narration": {
+    "en": "들리지 않던 소리가 점차 멀어지는 듯하다.",
+    "ko": "들리지 않던 소리가 점차 멀어지는 듯하다."
+   },
+   "image_hint": {
+    "en": "sound wave visualization, dark room"
+   },
+   "image_prompt": "sound wave visualization, dark room"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "data center at dawn",
+    "ko": "새벽 데이터 센터"
+   },
+   "narration": {
+    "en": "해가 뜨기 전, 기계들이 깨어난다.",
+    "ko": "해가 뜨기 전, 기계들이 깨어난다."
+   },
+   "image_hint": {
+    "en": "data center at dawn, sunlight entering, wide shot"
+   },
+   "image_prompt": "data center at dawn, sunlight entering, wide shot"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "a single chip on the table",
+    "ko": "탁자 위의 단 한 개의 칩"
+   },
+   "narration": {
+    "en": "손 위에서도 작게 존재하는 것",
+    "ko": "손 위에서도 작게 존재하는 것"
+   },
+   "image_hint": {
+    "en": "microchip on wooden table, morning light"
+   },
+   "image_prompt": "microchip on wooden table, morning light"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "TIPS17 NVIDIA",
+    "ko": "TIPS17 NVIDIA"
+   },
+   "narration": {
+    "en": "무언가가 시작되기 전, 준비가 되어 있다.",
+    "ko": "무언가가 시작되기 전, 준비가 되어 있다."
+   },
+   "image_hint": {
+    "en": "empty room, one chair, morning light"
+   },
+   "image_prompt": "empty room, one chair, morning light"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2026-12-31-stocks",
+ "theme": "stocks",
+ "symbol": "NVDA",
+ "quote": {
+  "text": "NVIDIA Corporation",
+  "author": "NASDAQ NVDA"
+ }
+}
