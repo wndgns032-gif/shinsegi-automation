@@ -1,0 +1,195 @@
+{
+ "title": {
+  "en": "Amazon: The Distance Between",
+  "ko": "아마존: 거리의 저편"
+ },
+ "caption": {
+  "en": "A company stretched from rivers to clouds, and the distance we keep from it.",
+  "ko": "강에서 구름까지 뻗어 있는 회사, 그리고 그 사이에서 우리가 느끼는 거리"
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "거리가 멀어졌다.",
+    "그리고 멀어지고 있었다."
+   ],
+   "ko": [
+    "거리가 멀어졌다.",
+    "그리고 멀어지고 있었다."
+   ]
+  },
+  "highlight": {
+   "en": "거리가 멀어졌다.",
+   "ko": "거리가 멀어졌다."
+  }
+ },
+ "moral": {
+  "en": "큰 것은 멀리서 보면 멀어만 보인다.",
+  "ko": "큰 것은 멀리서 보면 멀어만 보인다."
+ },
+ "cta": {
+  "en": "",
+  "ko": ""
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "시작은 강변에서",
+    "ko": "시작은 강변에서"
+   },
+   "narration": {
+    "en": "강변에 책을 쌓아두었다. 많지는 않았다.",
+    "ko": "강변에 책을 쌓아두었다. 많지는 않았다."
+   },
+   "image_hint": {
+    "en": "riverbank at dawn with a stack of old books, wide angle"
+   },
+   "image_prompt": "riverbank at dawn with a stack of old books, wide angle"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "확장은 공중에 있다",
+    "ko": "확장은 공중에 있다"
+   },
+   "narration": {
+    "en": "그 다음 날, 창고 문이 열렸다. 상자가 박스마다 나왔다.",
+    "ko": "그 다음 날, 창고 문이 열렸다. 상자가 박스마다 나왔다."
+   },
+   "image_hint": {
+    "en": "warehouse aisle stacked with cardboard boxes, lighting from above"
+   },
+   "image_prompt": "warehouse aisle stacked with cardboard boxes, lighting from above"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "서비스는 보이지 않는 곳에서",
+    "ko": "서비스는 보이지 않는 곳에서"
+   },
+   "narration": {
+    "en": "그때 그 서비스 이름은 AWS라 했다. 사람들은 그곳을 하늘이라고 불렀다.",
+    "ko": "그때 그 서비스 이름은 AWS라 했다. 사람들은 그곳을 하늘이라고 불렀다."
+   },
+   "image_hint": {
+    "en": "dark server room with rows of blinking lights, wide shot"
+   },
+   "image_prompt": "dark server room with rows of blinking lights, wide shot"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "구독은 문이 된다",
+    "ko": "구독은 문이 된다"
+   },
+   "narration": {
+    "en": "회원이 되면 문이 열린다. 그 안에는 무엇이 들어있을까.",
+    "ko": "회원이 되면 문이 열린다. 그 안에는 무엇이 들어있을까."
+   },
+   "image_hint": {
+    "en": "closed wooden door in a modern hallway, dim light"
+   },
+   "image_prompt": "closed wooden door in a modern hallway, dim light"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "장치는 손에 들려 있다",
+    "ko": "장치는 손에 들려 있다"
+   },
+   "narration": {
+    "en": "손에 들려진 리모컨이 있었다. 눌러보면 무언가가 시작된다.",
+    "ko": "손에 들려진 리모컨이 있었다. 눌러보면 무언가가 시작된다."
+   },
+   "image_hint": {
+    "en": "black remote control in a hand, blurred background"
+   },
+   "image_prompt": "black remote control in a hand, blurred background"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "보이는 것과 보이지 않는 것",
+    "ko": "보이는 것과 보이지 않는 것"
+   },
+   "narration": {
+    "en": "두 세계가 만나는 지점은 책상 위였다. 하나는 손에, 하나는 구름 속에 있었다.",
+    "ko": "두 세계가 만나는 지점은 책상 위였다. 하나는 손에, 하나는 구름 속에 있었다."
+   },
+   "image_hint": {
+    "en": "desk with laptop and notepad, sunlight from side"
+   },
+   "image_prompt": "desk with laptop and notepad, sunlight from side"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "무게는 가볍게 느껴진다",
+    "ko": "무게는 가볍게 느껴진다"
+   },
+   "narration": {
+    "en": "무거운 상자가 가볍다고 느껴지는 순간이 왔다. 익숙해짐이 무게를 지웠다.",
+    "ko": "무거운 상자가 가볍다고 느껴지는 순간이 왔다. 익숙해짐이 무게를 지웠다."
+   },
+   "image_hint": {
+    "en": "parcel being lifted by a conveyor belt, motion blur"
+   },
+   "image_prompt": "parcel being lifted by a conveyor belt, motion blur"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "지금 이 창고에서",
+    "ko": "지금 이 창고에서"
+   },
+   "narration": {
+    "en": "박스 하나가 정리된다. 다른 하나는 아직도 출발도 하지 못했다.",
+    "ko": "박스 하나가 정리된다. 다른 하나는 아직도 출발도 하지 못했다."
+   },
+   "image_hint": {
+    "en": "warehouse worker placing a box on a shelf, side view"
+   },
+   "image_prompt": "warehouse worker placing a box on a shelf, side view"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "우리는 여기서 멈춰 있다",
+    "ko": "우리는 여기서 멈춰 있다"
+   },
+   "narration": {
+    "en": "이미 떠 있던 곳에서 우리는 아직 서 있다. 같은 공기를 마시지만 다른 높이에 있다.",
+    "ko": "이미 떠 있던 곳에서 우리는 아직 서 있다. 같은 공기를 마시지만 다른 높이에 있다."
+   },
+   "image_hint": {
+    "en": "city skyline at dusk, small figure looking up"
+   },
+   "image_prompt": "city skyline at dusk, small figure looking up"
+  },
+  {
+   "act": "moral",
+   "subtitle": {
+    "en": "거리두기의 목적",
+    "ko": "거리두기의 목적"
+   },
+   "narration": {
+    "en": "멀리 있어도 괜찮다. 다만 방향만은 확인해야 하니까.",
+    "ko": "멀리 있어도 괜찮다. 다만 방향만은 확인해야 하니까."
+   },
+   "image_hint": {
+    "en": "single person standing on a hill at sunrise, silhouette"
+   },
+   "image_prompt": "single person standing on a hill at sunrise, silhouette"
+  }
+ ],
+ "naturalness_issues": [],
+ "repaired": false,
+ "date": "2027-01-01-stocks",
+ "theme": "stocks",
+ "symbol": "AMZN",
+ "quote": {
+  "text": "Amazon.com, Inc.",
+  "author": "NASDAQ AMZN"
+ }
+}
