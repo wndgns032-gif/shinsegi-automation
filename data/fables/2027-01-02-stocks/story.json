@@ -1,0 +1,186 @@
+{
+ "title": {
+  "en": "The Architecture of Growth",
+  "ko": "성장의 설계"
+ },
+ "caption": {
+  "en": "A company built on quiet infrastructure, not flashy launches.",
+  "ko": "화려한 출시를 하기보다 묵묵히 인프라를 쌓아온 기업"
+ },
+ "hook": {
+  "lines": {
+   "en": [
+    "Everything starts with a corner.",
+    "Custom chips reshape the road.",
+    "Then the software arrived."
+   ],
+   "ko": [
+    "모든 것은 모서리에서 시작된다",
+    "맞춤형 반도체가 길을 바꾼다",
+    "그리고 소프트웨어가 도착했다"
+   ]
+  },
+  "highlight": {
+   "en": "Broadcom's rise is written in the details few notice.",
+   "ko": "보드컴의 성장은 몇 명이 주목하지 않는 디테일에 적혀 있다"
+  }
+ },
+ "moral": {
+  "en": "Success is the sum of unglamorous choices made consistently.",
+  "ko": "성공은 화려하지 않은 선택들의 합이다"
+ },
+ "cta": {
+  "en": "Watch how quiet systems change everything.",
+  "ko": "조용한 시스템이 어떻게 모든 것을 바꾸는지 살펴보라"
+ },
+ "scenes": [
+  {
+   "act": "hook",
+   "subtitle": {
+    "en": "The quiet architect",
+    "ko": "조용한 건축가"
+   },
+   "narration": {
+    "en": "A corner of a server room. Racks of gray boxes hum silently.",
+    "ko": "서버실 한 구석. 회색 상자들의 군단이 조용히 웅거한다"
+   },
+   "image_hint": {
+    "en": "server room interior, rows of rackmount servers, minimal lighting"
+   },
+   "image_prompt": "server room interior, rows of rackmount servers, minimal lighting"
+  },
+  {
+   "act": "tension",
+   "subtitle": {
+    "en": "The demand for speed",
+    "ko": "속도에 대한 갈망"
+   },
+   "narration": {
+    "en": "Data centers choke on generic circuits. The old way cannot keep up.",
+    "ko": "데이터센터가 일반적인 회로에 목을 맨다. 예전 방식은 따라잡지 못한다"
+   },
+   "image_hint": {
+    "en": "overheated server rack, cables tangled, warning lights blinking"
+   },
+   "image_prompt": "overheated server rack, cables tangled, warning lights blinking"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "A custom solution takes shape",
+    "ko": "맞춤형 솔루션이 자리를 잡는다"
+   },
+   "narration": {
+    "en": "Engineers sketch a new silicon. It is not for mass market. It is for a specific client need.",
+    "ko": "엔지니어들이 새로운 실리콘을 그린다. 대량 시장을 위한 것이 아니다. 특정 클라이언트의 니즈를 위한 것이다"
+   },
+   "image_hint": {
+    "en": "engineer's hands sketching a circuit diagram on a blueprint"
+   },
+   "image_prompt": "engineer's hands sketching a circuit diagram on a blueprint"
+  },
+  {
+   "act": "body",
+   "subtitle": {
+    "en": "The design moves to fabrication",
+    "ko": "설계가 파운드리로 이동한다"
+   },
+   "narration": {
+    "en": "Wafers are sliced. Tested. Failed chips are discarded. Perfection is a numbers game.",
+    "ko": "웨이퍼가 잘린다. 검사된다. 불량품은 버려진다. perfection은 숫자의 게임이다"
+   },
+   "image_hint": {
+    "en": "clean room, workers in blue suits handling silicon wafers"
+   },
+   "image_prompt": "clean room, workers in blue suits handling silicon wafers"
+  },
+  {
+   "act=": "turn",
+   "subtitle": {
+    "en": "The invisible layer becomes essential",
+    "ko": "눈에 보이지 않는 층이 필수적이 된다"
+   },
+   "narration": {
+    "en": "A chip that fits perfectly. A connection that does not lag. The client smiles.",
+    "ko": "스스로에 완벽하게 맞는 칩. 지연되지 않는 연결. 클라이언트가 sourire한다"
+   },
+   "image_hint": {
+    "en": "close up of a microchip pattern, intricate and precise"
+   },
+   "act": "body",
+   "image_prompt": "intricate and precise"
+  },
+  {
+   "act": "turn",
+   "subtitle": {
+    "en": "Software follows the hardware",
+    "ko": "소프트웨어가 하드웨어를 따른다"
+   },
+   "narration": {
+    "en": "The chip needs an operating system. Code is written. Layers are added. The infrastructure grows inward.",
+    "ko": "칩은 운영체제가 필요하다. 코드가 작성된다. 레이어가 추가된다. 인프라는 내부로 깊어간다"
+   },
+   "image_hint": {
+    "en": "lines of code scrolling on a dark screen, green characters"
+   },
+   "image_prompt": "lines of code scrolling on a dark screen, green characters"
+  },
+  {
+   "act": "real",
+   "subtitle": {
+    "en": "Three years of quiet iteration",
+    "ko": "조용한 3년 주기"
+   },
+   "narration": {
+    "en": "Year one: a prototype. Year two: refinements. Year three: adoption. The market shifts silently.",
+    "ko": "1년 차: 시제품. 2년 차: 보완점. 3년 차: 수용. 시장은 조용히 변한다"
+   },
+   "image_hint": {
+    "en": "a calendar page turning slowly, each month marked with a small checkmark"
+   },
+   "image_prompt": "a calendar page turning slowly, each month marked with a small checkmark"
+  },
+  {
+   "act": "now",
+   "subtitle": {
+    "en": "The result is everywhere but unseen",
+    "ko": "결과는 everywhere 눈에 보이지 않지만"
+   },
+   "narration": {
+    "en": "$386.85 per share. The price reflects the invisible architecture beneath.",
+    "ko": "$386.85 per 주. 가격은 그 아래에 숨겨진 보이지 않는 아키텍처를 반영한다"
+   },
+   "image_hint": {
+    "en": "a stock ticker scrolling green numbers on a digital screen"
+   },
+   "image_prompt": "a stock ticker scrolling green numbers on a digital screen"
+  },
+  {
+   "act=": "moral",
+   "subtitle": {
+    "en": "Build what others ignore.",
+    "ko": "남들이 무시하는 것을 만들어라"
+   },
+   "narration": {
+    "en": "Broadcom did not chase trends. It filled a gap no one spoke of.",
+    "ko": "보드컴은 트렌드를 쫓지 않았다. 아무도 말하지 않는 간극을 채웠다"
+   },
+   "image_hint": {
+    "en": "a empty workshop bench with a single tool sitting in the middle"
+   },
+   "act": "now",
+   "image_prompt": "a empty workshop bench with a single tool sitting in the middle"
+  }
+ ],
+ "naturalness_issues": [
+  "장면 수 부족: 9개 — 10개 필요"
+ ],
+ "repaired": false,
+ "date": "2027-01-02-stocks",
+ "theme": "stocks",
+ "symbol": "AVGO",
+ "quote": {
+  "text": "Broadcom Inc.",
+  "author": "NASDAQ AVGO"
+ }
+}
